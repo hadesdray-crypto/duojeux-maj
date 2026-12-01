@@ -1,0 +1,265 @@
+/* Duo Jeux — style de base (thème sombre néon). Les autres thèmes iront dans le menu Réglages. */
+:root{
+  --bg:#0b1020; --card:#151c33; --card2:#1d2646; --txt:#f2f5ff; --mut:#9aa6cf;
+  --main:#27e0b3; --main-d:#0f9c7c; --warn:#ffb020; --bad:#ff5470; --good:#3ddc84; --blue:#4da3ff;
+  --r:18px; --pad:16px; --fs:18px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;user-select:none}
+html,body{margin:0;height:100%;background:radial-gradient(120% 80% at 50% 0%,#1d2a5a 0%,var(--bg) 60%);color:var(--txt);font-family:system-ui,-apple-system,Roboto,"Segoe UI",sans-serif;font-size:var(--fs);overflow:hidden;overscroll-behavior:none}
+#app{position:fixed;inset:0;display:flex;flex-direction:column;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.screen{flex:1;display:flex;flex-direction:column;min-height:0}
+.scroll{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:var(--pad);display:flex;flex-direction:column;gap:12px}
+.bar{display:flex;align-items:center;gap:10px;padding:10px var(--pad);background:var(--card);min-height:56px}
+.bar h1{font-size:1.1em;margin:0;flex:1;line-height:1.15;min-width:0}
+.bar h1.long{font-size:.9em}
+h1,h2,h3{margin:0}
+h2{font-size:1.25em} h3{font-size:1.05em}
+p{margin:0;line-height:1.35}
+.mut{color:var(--mut);font-size:.9em}
+.card{background:var(--card);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;gap:8px}
+.card.sel{outline:3px solid var(--main)}
+.btn{appearance:none;border:0;border-radius:var(--r);min-height:56px;padding:12px 18px;font:inherit;font-weight:700;color:#04231c;background:var(--main);box-shadow:0 4px 0 var(--main-d);cursor:pointer;text-align:center}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--main-d)}
+.btn.sec{background:var(--card2);color:var(--txt);box-shadow:0 4px 0 #0d1330}
+.btn.bad{background:var(--bad);color:#fff;box-shadow:0 4px 0 #a3243c}
+.btn.warn{background:var(--warn);box-shadow:0 4px 0 #a06a00}
+.btn.big{min-height:80px;font-size:1.25em}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.row{display:flex;gap:10px}.row>*{flex:1}
+.badge{display:inline-block;padding:3px 10px;border-radius:99px;font-size:.8em;font-weight:700;background:var(--card2)}
+.badge.ok{background:var(--good);color:#06280f}.badge.ko{background:var(--bad);color:#fff}.badge.skip{background:var(--warn);color:#2a1b00}.badge.run{background:var(--blue);color:#001a33}
+.code{font-size:3em;letter-spacing:.25em;font-weight:800;text-align:center;color:var(--main);padding:8px 0}
+input[type=text],input[type=tel],select{font:inherit;color:var(--txt);background:var(--card2);border:2px solid #2c3866;border-radius:14px;padding:14px;width:100%;user-select:text}
+.codeinput{font-size:2.4em;text-align:center;letter-spacing:.3em}
+.modal{position:fixed;inset:0;background:rgba(3,6,16,.8);display:flex;align-items:center;justify-content:center;padding:16px;z-index:50}
+.modal .box{background:var(--card);border-radius:var(--r);padding:16px;max-height:calc(100% - 24px);width:100%;max-width:520px;display:flex;flex-direction:column;gap:12px}
+.modal .box .body{overflow-y:auto;display:flex;flex-direction:column;gap:10px;min-height:0}
+.toast{flex:none;margin:calc(env(safe-area-inset-top,0px) + 6px) 44px 4px;background:#000d;padding:8px 14px;border-radius:14px;pointer-events:none;text-align:center;font-size:.9em}.bar h1.toasting{font-size:.74em!important;line-height:1.12;white-space:normal;color:#ffd36b;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-height:3.4em}.busyring{position:fixed;top:calc(env(safe-area-inset-top,0px) + 5px);right:6px;z-index:61;width:30px;height:30px;border-radius:50%;border:4px solid #ffffff33;border-top-color:var(--main);animation:busyspin .8s linear infinite;pointer-events:none}@keyframes busyspin{to{transform:rotate(360deg)}}body.isbusy .qhelp{visibility:hidden}
+.game{position:relative;flex:1;min-height:0;display:flex;flex-direction:column}
+.game canvas{flex:1;min-height:0;width:100%;display:block;touch-action:none}
+.hud{display:flex;justify-content:space-between;gap:8px;padding:6px 12px;background:#0008;font-weight:700}
+.controls{display:flex;gap:10px;padding:10px;background:var(--card)}
+.controls .btn{flex:1 1 0;min-width:0;min-height:72px;font-size:1em;padding:8px 6px;overflow-wrap:anywhere}
+.bigmsg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:14px;background:#050a1ccc;text-align:center;padding:24px;z-index:5;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.bigmsg>:first-child{margin-top:auto}.bigmsg>:last-child{margin-bottom:auto}.bigmsg>*{flex:0 0 auto;max-width:100%}
+.bigmsg h2{font-size:2em}
+.meter{height:18px;border-radius:9px;background:#0007;overflow:hidden}.meter>i{display:block;height:100%;background:var(--main);transition:width .1s}
+.meter.hot>i{background:var(--bad)}.meter.hp>i{background:var(--good)}.meter.st>i{background:var(--blue)}
+.step{display:flex;gap:6px;justify-content:center}.step i{width:10px;height:10px;border-radius:50%;background:var(--card2)}.step i.on{background:var(--main)}
+.tbl{width:100%;border-collapse:collapse;font-size:.9em}.tbl td,.tbl th{padding:6px 4px;text-align:left;border-bottom:1px solid #2c3866;vertical-align:top}
+.bigtxt{font-size:1.4em;font-weight:700;text-align:center}
+@media (min-width:700px){#app{max-width:520px;margin:0 auto}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* Habillage enfant */
+.btn{border-radius:22px;letter-spacing:.2px}
+.card{border-radius:22px;background:linear-gradient(180deg,#1a2347,#141b36)}
+.gamecard{flex-direction:row;gap:12px;align-items:stretch;border-left:8px solid var(--gc,#27e0b3)}
+.gamecard .ico{flex:0 0 96px;display:flex;align-items:center;justify-content:center}
+.gamecard .txt{flex:1;display:flex;flex-direction:column;gap:6px;min-width:0}
+.hero{display:flex;align-items:center;gap:10px;justify-content:center}
+.bubble{background:#fff;color:#0b1020;border-radius:20px 20px 20px 4px;padding:10px 14px;font-weight:700;max-width:60%}
+.title{font-size:2.2em;font-weight:900;text-align:center;letter-spacing:.5px;background:linear-gradient(90deg,#27e0b3,#4da3ff,#ff7a90);-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.bob{animation:bob 2.4s ease-in-out infinite}
+.overlay-lost{position:fixed;inset:0;background:#050a1ce6;z-index:70;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center}
+/* Écran tactile réel : pas de zoom ni de défilement qui coupe un bouton maintenu */
+.btn,button{touch-action:manipulation}
+.controls .btn,.controls button,.game canvas{touch-action:none}
+
+/* Rémi et explications en images */
+.stepline{display:flex;gap:12px;align-items:center;margin:10px 0}
+.stepline .num{flex:0 0 36px;height:36px;border-radius:50%;background:var(--main);color:#06241c;font-weight:900;display:flex;align-items:center;justify-content:center}
+.modal .hero{margin-bottom:6px}
+
+/* Boutons du canon : grands, nets, réaction immédiate */
+.controls .row.pad{gap:8px}
+.controls .btn.tir{min-height:104px;font-size:1.6em;letter-spacing:2px;border-radius:50px;flex:1.3 1 0}
+.controls .btn.dir{min-height:104px;font-size:1.1em}
+.controls .btn.held{transform:translateY(3px);filter:brightness(1.25);box-shadow:0 1px 0 #0006}
+.controls .btn.voix{min-height:52px}
+
+.gamecard .cov{width:96px;height:96px;border-radius:16px;object-fit:cover;box-shadow:0 3px 10px #0008;border:2px solid #fff2}
+
+/* ===== Habillage peint (classe « ui » ajoutée quand les images sont chargées ; sinon l'ancien style reste) ===== */
+.bi{display:flex;align-items:center;justify-content:center;gap:10px;text-align:left}
+.bi .uis{flex:0 0 auto}
+.scene{display:block;width:100%;max-height:190px;object-fit:cover;border-radius:18px;box-shadow:0 3px 10px #0008}
+.spin{animation:spin 2.4s linear infinite;display:block;margin:0 auto}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ui .btn.big{min-height:84px}
+.ui .controls .btn{min-height:76px}
+.ui .controls .btn.tir{min-height:108px}
+.ui .controls .btn.dir{min-height:108px}
+.ui .gamecard{border-left:1px solid transparent}
+.ui .gamecard .cov{border-color:var(--gc,#fff2)}
+.ui .modal .box h2{text-align:center}
+.ui .badge{background:none;padding:3px 10px 3px 26px;position:relative}
+.ui .badge::before{content:'';position:absolute;left:3px;top:50%;width:20px;height:20px;margin-top:-10px;background:url(../img/ui/ic_info.webp) center/contain no-repeat}
+.ui .badge.ok::before{background-image:url(../img/ui/ic_check.webp)}.ui .badge.ko::before{background-image:url(../img/ui/ic_close.webp)}.ui .badge.skip::before{background-image:url(../img/ui/ic_warn.webp)}
+.ui .badge.ok{color:#8bf5b2}.ui .badge.ko{color:#ff9aab}.ui .badge.skip{color:#ffd27a}.ui .badge.run{color:#9fd0ff}
+.ui .meter.hot>i{filter:hue-rotate(-40deg) saturate(1.6)}.ui .meter.st>i{filter:hue-rotate(150deg)}.ui .meter.hp>i{filter:hue-rotate(60deg)}
+.ui .stepline .num{background:radial-gradient(circle at 35% 30%,#ffe9a0,#e0a526 60%,#8a5a00);color:#3a2600;border:2px solid #fff6;box-shadow:0 2px 4px #0008}
+.ui .bubble,.ui .remi-bubble{border:3px solid #26324f}
+/* Fonds d'écran : on garde un voile sombre pour que le texte reste lisible */
+body[data-scr]{background-size:cover;background-position:center;background-attachment:fixed}
+.ui body[data-scr=accueil]{background-image:linear-gradient(#0b1020b0,#0b1020d8),url(../img/scr/accueil.webp)}
+.ui body[data-scr=menu]{background-image:linear-gradient(#0b1020b0,#0b1020d8),url(../img/scr/menu.webp)}
+.ui body[data-scr=appairage]{background-image:linear-gradient(#0b1020a0,#0b1020d0),url(../img/scr/appairage.webp)}
+.ui body[data-scr=cabine]{background-image:linear-gradient(#0b1020b8,#0b1020e0),url(../img/scr/cabine.webp)}
+.ui body[data-scr=sousmarin]{background-image:linear-gradient(#0b1020a0,#0b1020d0),url(../img/scr/sousmarin.webp)}
+.ui body[data-scr=porte]{background-image:linear-gradient(#0b1020a8,#0b1020d8),url(../img/scr/porte.webp)}
+.ui .modal.carte{background:linear-gradient(#0b1020b0,#0b1020d8),url(../img/scr/carte.webp) center/cover}
+.ui .bigmsg.fin-win{background:linear-gradient(#050a1c99,#050a1cc0),url(../img/scr/chateau.webp) center/cover}
+.ui .bigmsg.fin-lose{background:linear-gradient(#050a1cc0,#050a1cd8),url(../img/scr/accueil.webp) center/cover}
+.ui .overlay-lost{background:linear-gradient(#050a1ccc,#050a1ce8),url(../img/scr/appairage.webp) center/cover}
+.hero .rem{display:block}
+.avbtn{appearance:none;border:0;background:none;padding:2px;border-radius:50%;display:flex;align-items:center;justify-content:center;touch-action:manipulation;cursor:pointer}
+.avbtn:active{transform:scale(.92)}
+.ui .bar .btn{min-height:48px!important;padding:2px 16px!important}
+.ui .row .btn,.ui .row>*{min-width:0}
+.ui .btn{min-height:64px}
+.ui .row .btn .bi{gap:4px;font-size:.86em}
+.ui .row .btn:has(.bi){padding-left:6px;padding-right:6px}
+.ui .row .btn .bi .uis{transform:scale(.75);margin:-4px -6px}
+.ui .card:empty{display:none}
+.ui .card .card{border:0;border-image:none;padding:0;background:none}
+.ui .card.hero{flex-direction:row}
+.ui .bar h1{font-size:1em;line-height:1.1}
+.ui .bar h1.long{font-size:.82em}
+.ui .bi[style*="column"]{text-align:center}
+.ui .controls .btn{padding:6px 8px;overflow-wrap:normal;word-break:keep-all;hyphens:none;font-size:.95em;border-image-width:24px 20px}
+.ui .controls .btn.tir{font-size:1.5em}
+h1,h2,h3,.bigtxt{text-wrap:balance}
+
+/* Menu des jeux par catégories */
+.cats{flex:0 0 auto}
+.glist{display:flex;flex-direction:column;gap:12px}
+/* Bouton « ? » : signaler un problème, discret, dans le coin */
+.qhelp{position:fixed;top:calc(env(safe-area-inset-top,0px) + 5px);right:6px;z-index:60;width:30px;height:30px;min-width:30px;min-height:30px;padding:0;border-radius:50%;border:1px solid #ffffff55;background:#0b1230aa;color:#fff;font:700 16px/1 system-ui,sans-serif;opacity:.7;touch-action:manipulation}
+.qhelp:active{opacity:1}
+.reportbox{width:100%;min-height:90px;border-radius:12px;border:1px solid #ffffff44;background:#0b1230;color:#fff;padding:10px;font:inherit}
+.tocomplete{border:2px dashed #ffffff66;border-radius:12px;padding:10px;margin:8px 0}
+.bar,.ui .bar{padding-right:46px!important}
+
+/* Duel de bateaux : tenue à deux pouces (saut à gauche, tirs à droite, gros tir au milieu) */
+.controls.merctl{display:grid;grid-template-columns:1fr 1.05fr 1fr;grid-template-rows:1fr 1fr;gap:6px;padding:6px 4px;column-gap:6px}
+.controls.merctl .btn{min-height:60px;padding:4px 2px;font-size:.95em;line-height:1.1;overflow-wrap:normal;word-break:keep-all;hyphens:none;min-width:0}
+.controls.merctl .saut{grid-column:1;grid-row:1 / span 2;font-size:1.2em}
+.controls.merctl .bomb{grid-column:2;grid-row:1 / span 2;font-size:1.05em}
+.controls.merctl .tir1{grid-column:3;grid-row:1;font-size:1.25em}
+.controls.merctl .tir2{grid-column:3;grid-row:2}
+.ui .controls.merctl .btn{min-height:60px;padding:4px 2px;font-size:.9em;border-image-width:20px 16px}
+.ui .controls.merctl .saut,.ui .controls.merctl .bomb{font-size:1em}
+.ui .controls.merctl .tir1{font-size:1.15em}
+
+/* Compte à rebours avant le départ et pause commune */
+.bigmsg.countdown{justify-content:center;background:#050a1cd9}
+.bigmsg.countdown .cd-num{font-size:5em;font-weight:900;color:#ffd24d;line-height:1.1;text-shadow:0 4px 0 #0008;animation:cdready .9s ease-out infinite}
+@keyframes cdready{0%{transform:scale(1.25)}60%{transform:scale(1)}100%{transform:scale(1)}}
+/* Barre du jeu : « Quitter | titre | Pause » — sur les petits écrans, boutons plus serrés pour laisser la place au titre */
+@media (max-width:375px){ .ui .bar .btn{padding:2px 9px!important;font-size:.95em} .ui .bar{padding-left:12px;gap:6px} .bar h1{text-align:center} }
+.bar h1{text-align:center}
+
+
+/* ===================================================================================================================
+   HARMONIE : un seul modèle par élément, partout (accueil, menus, règles, réglages, pause, fin, fenêtres, jeux).
+   Images : img/menus/ (barre_titre, panneau_cuir, panneau_parchemin, carte_jeu, onglets, btn_*, interrupteur_*, glissiere, jauge_*,
+   medaillon, sceau, laurier, separateur). Les composants JS sont dans js/core/win.js. Sans images : l'ancien style reste.
+   =================================================================================================================== */
+.ui{--cuir:url(../img/menus/panneau_cuir.webp);--parch:url(../img/menus/panneau_parchemin.webp)}
+/* Boutons bijoux : vert = principal, bleu = secondaire (sec), rouge = danger (bad / warn) ; enfoncés à l'appui */
+.ui .btn{--bi:url(../img/menus/btn_vert.webp);--bp:url(../img/menus/btn_vert_appuye.webp);background:none;box-shadow:none;border:1px solid transparent;border-image:var(--bi) 22 24 fill / 15px 17px stretch;border-radius:0;padding:12px 22px;min-height:60px;color:#fff;font-weight:800;text-shadow:0 2px 2px #000b;letter-spacing:.2px}
+.ui .btn.sec{--bi:url(../img/menus/btn_bleu.webp);--bp:url(../img/menus/btn_bleu_appuye.webp);color:#fff;text-shadow:0 2px 2px #000b}
+.ui .btn.bad,.ui .btn.warn{--bi:url(../img/menus/btn_rouge.webp);--bp:url(../img/menus/btn_rouge_appuye.webp);color:#fff;text-shadow:0 2px 2px #000b}
+.ui .btn:active,.ui .btn.held{border-image-source:var(--bp);transform:translateY(1px);filter:none;box-shadow:none}
+.ui .btn.held{filter:brightness(1.12)}
+.ui .btn[disabled]{filter:grayscale(.9) brightness(.7);opacity:.75}
+.ui .btn.big{min-height:76px;font-size:1.2em}
+/* Panneaux : cuir pour les cartes et les fenêtres, parchemin pour les règles et les bulles, barre de titre bois et cuivre */
+.ui .card,.ui .win{background:none;border:1px solid transparent;border-image:var(--cuir) 80 fill / 26px stretch;border-radius:0;box-shadow:none;padding:24px 22px}
+.ui .card.sel{outline:none;filter:brightness(1.2)}
+.ui .win .card{border:0;border-image:none;background:#0000003a;border-radius:16px;padding:10px 12px}
+.ui .bar{background:none;border:1px solid transparent;border-image:url(../img/menus/barre_titre.webp) 56 fill / 17px stretch;border-radius:0;padding:10px 24px;min-height:62px}
+.ui .hud{background:none;border:1px solid transparent;border-image:url(../img/menus/barre_titre.webp) 56 fill / 11px stretch;border-radius:0;padding:5px 16px;min-height:38px;align-items:center}
+.ui .gamecard{border-image:url(../img/menus/carte_jeu_large.webp) 44 fill / 24px stretch;border-left:1px solid transparent;padding:16px 22px 16px 20px;min-height:124px;align-items:center}
+.ui .gamecard .ico{flex:0 0 88px}
+.ui .gamecard .cov{width:88px;height:88px}
+.ui .parch,.ui .bubble,.ui .remi-bubble{background:none;border:1px solid transparent;border-image:var(--parch) 80 fill / 20px stretch;border-radius:0;color:#3a2812;box-shadow:none}
+.ui .parch{padding:20px 22px}
+.ui .bubble{padding:16px 22px;max-width:62%;font-weight:700}
+.ui .remi-bubble{padding:14px 24px 14px 18px;font-weight:700}
+.ui .parch .stepline .num{background:radial-gradient(circle at 35% 30%,#ffe9a0,#e0a526 60%,#8a5a00);color:#3a2600}
+.rulelist{display:flex;flex-direction:column;gap:6px;width:100%}
+/* Fenêtre commune (modal, pause, règles, réglages de partie, fin) : titre, corps qui défile, boutons toujours visibles */
+.modal,.bigmsg{align-items:center;justify-content:center}
+.modal{padding:10px 8px}
+.win{display:flex;flex-direction:column;gap:10px;width:100%;max-width:440px;max-height:100%;min-height:0;text-align:center}
+.modal .box.win{max-width:440px;max-height:calc(100% - 12px)}
+.bigmsg{padding:10px 8px;overflow:hidden;gap:0}
+.bigmsg>.win{margin:0}
+.bigmsg.countdown{flex-direction:column;gap:14px}
+.win-title{font-size:1.5em;line-height:1.15;text-wrap:balance;flex:none}
+.ui .win-title::after{content:'';display:block;height:22px;margin:4px auto -4px;background:url(../img/menus/separateur.webp) center/contain no-repeat}
+.win-body{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;display:flex;flex-direction:column;gap:12px;align-items:stretch;padding:2px 0}
+.win-body>*{flex:none;max-width:100%}
+.win-body p{text-align:center;white-space:pre-line}.win-body p.long{text-align:left}
+.win-foot{flex:none;display:flex;flex-direction:column;gap:8px}
+.win-foot .btn{width:100%;min-width:0}
+.win-foot.duo{flex-direction:row}.win-foot.duo .btn{flex:1 1 0}
+.win-foot:empty{display:none}
+.win .hero{justify-content:center}
+.ui .win .badge{align-self:center}
+/* Choix (réglages, catégories, difficulté, manette) : mêmes onglets partout */
+.seg{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.seg .tab{flex:1 1 auto;min-width:0}
+.tab{appearance:none;font:inherit;font-weight:800;color:#f2e6cf;background:#2b2013;border:2px solid #7a5a2a;border-radius:12px;min-height:48px;padding:6px 14px;text-align:center;line-height:1.15;cursor:pointer;touch-action:manipulation}
+.tab.on{background:#d9a93c;color:#2c1a00;border-color:#ffe08a}
+.tab[disabled]{opacity:.8}
+.ui .tab{background:none;border:1px solid transparent;border-image:url(../img/menus/onglet_off.webp) 24 18 fill / 15px 11px stretch;border-radius:0;padding:10px 16px;color:#f2e6cf;text-shadow:0 1px 2px #000c}
+.ui .tab.on{border-image-source:url(../img/menus/onglet_on.webp);color:#2c1a00;text-shadow:0 1px 0 #fff6}
+.tab .bi{gap:6px}
+.opt{display:flex;flex-direction:column;gap:6px;width:100%;text-align:left}
+.opt .lab{font-weight:800}
+.opt .txt{font-size:.88em;color:var(--mut)}
+.win .opt .lab{text-align:center}
+/* Interrupteur, curseur, jauge */
+.ui input[type=checkbox]{appearance:none;-webkit-appearance:none;width:68px!important;height:40px!important;border:0;background:url(../img/menus/interrupteur_off.webp) center/contain no-repeat;flex:0 0 68px;margin:0}
+.ui input[type=checkbox]:checked{background-image:url(../img/menus/interrupteur_on.webp)}
+.ui input[type=range]{-webkit-appearance:none;appearance:none;background:none;height:48px;margin:0;width:100%;padding:0}
+.ui input[type=range]::-webkit-slider-runnable-track{height:36px;background:url(../img/menus/glissiere_piste.webp) center/100% 100% no-repeat}
+.ui input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:46px;height:46px;margin-top:-5px;border:0;background:url(../img/menus/curseur.webp) center/contain no-repeat}
+.ui input[type=range]::-moz-range-track{height:36px;background:url(../img/menus/glissiere_piste.webp) center/100% 100% no-repeat}
+.ui input[type=range]::-moz-range-thumb{width:46px;height:46px;border:0;background:url(../img/menus/curseur.webp) center/contain no-repeat}
+.ui .meter{background:url(../img/menus/jauge_vide.webp) center/100% 100% no-repeat;height:28px;border-radius:0}
+.ui .meter>i{background:url(../img/menus/jauge_pleine.webp) left center/100% 100% no-repeat;border-radius:0}
+.ui select,.ui input[type=text],.ui input[type=tel]{background:#0000004a;border:2px solid #b87333;color:var(--txt)}
+/* Médaillon des joueurs */
+.medal{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
+.medal-in{position:relative;width:76px;height:62px;display:flex;align-items:center;justify-content:center}
+.medal-in>*{position:relative;z-index:0;border-radius:50%;overflow:hidden}
+.ui .medal-in::after{content:'';position:absolute;inset:0;z-index:1;background:url(../img/menus/medaillon.webp) center/100% 100% no-repeat;pointer-events:none}
+.medal-lab{font-weight:700}
+/* Onglets du menu des jeux et petits ornements */
+.cats{margin:2px 0 4px}.cats .tab .bi{justify-content:center}
+.ui .cats .tab{padding:8px 12px}
+.ui .bar .btn,.ui .bar .btn.sec{min-height:48px!important;padding:2px 14px!important}
+.ui .hud .btn{min-height:36px!important;padding:2px 12px!important}
+.mico{vertical-align:middle;filter:drop-shadow(0 2px 2px #0008)}
+.bi .mico{flex:0 0 auto}
+.ui .bigmsg.fin-win,.ui .bigmsg.fin-lose{background-blend-mode:normal}
+.reportbox{background:#0000004a;border-color:#b87333}
+.seg.lvl .tab{display:flex;flex-direction:column;align-items:center;gap:2px;flex:1 1 28%}
+.seg.lvl .tab .rem{display:block}
+.duel{background:#0000004d;border-radius:16px;padding:10px 12px}
+.ui .sx-gauge{background:url(../img/menus/jauge_vide.webp) center/100% 100% no-repeat;border-radius:0;height:28px}
+.ui .sx-gauge i{background:url(../img/menus/jauge_pleine.webp) left center/100% 100% no-repeat}
+.win-foot.duo{flex-direction:row}
+.medal.lg .medal-in{width:190px;height:156px}.medal.lg .medal-in>*{border-radius:50%}
+.tab{display:flex;align-items:center;justify-content:center;gap:6px}
+/* Écran « Délimite ta pièce » (zone.js) : même fenêtre cuir que les autres */
+.ui .zn{inset:6px;background:none;border:1px solid transparent;border-image:var(--cuir) 80 fill / 26px stretch;border-radius:0;padding:26px 22px}
+.bigmsg{z-index:8}
+.bar h1.toasting .remi-pic{display:inline-block;vertical-align:middle;margin-right:6px;line-height:0}.bar h1.toasting .remi-pic svg{height:26px;width:auto}
+@media (max-width:374px){.bar h1.toasting{font-size:.66em!important;line-height:1.08}.bar h1.toasting .remi-pic svg{height:22px}}
+.bar h1.toasting .remi-pic{float:left;margin:0 6px 0 0}
