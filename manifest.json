@@ -1,0 +1,2829 @@
+{
+ "build": 41,
+ "version": "0.6",
+ "minNative": 0,
+ "notes": [
+  "Après l'installation d'une nouvelle version, c'est bien elle qui s'affiche (et plus l'ancienne mise à jour). « Chercher une mise à jour » propose aussi d'installer la nouvelle partie interne.",
+  "Jouer à deux sans Wi-Fi commun : ton téléphone crée lui-même un petit Wi-Fi pour la partie, même s'il est déjà sur un Wi-Fi. Mises à jour : une jauge montre l'avancement. Corrigé : le code à flasher manquait et le mot « null » s'affichait.",
+  "Jouer sans internet : si l'appli installée est trop ancienne, le bouton « Mettre à jour » télécharge tout seul la nouvelle version (il suffit de toucher « Installer »).",
+  "Flèche retour : à l'accueil, l'appli propose de quitter.",
+  "Mécha du désert : vagues plus longues avec des groupes serrés, 25 obus au départ ; le chargeur forge des obus avec la ferraille (frappe en rythme), répare à la main, chasse les scorpions voleurs et assemble à l'établi des obus perçants ou explosifs (Rémi sait tout faire).",
+  "Jeux à la voix (Cours, Bâton !, Bataille de cris, tir à la voix) : la musique et les bruitages se coupent tout seuls pendant que le micro écoute, réglage compris, puis reviennent.",
+  "Nouveau jeu « Cours, Bâton ! » : course de zombies pirates sur le quai, pilotée à la voix (« Ohhh » pour se baisser, « Pop » petit saut, « Pouf » gros saut), réglage de ta voix, boutons de secours, zoom aux doigts, contre Rémi ou à deux téléphones.",
+  "Trois jeux plus beaux : Tour à abattre (plage, vraies poutres et pierres, catapultes, drapeau pirate, poussière), Course de pas (coureurs qui courent sur le ponton) et Duel de pistolets (cabine de bateau, tireur, chapeau qui s'envole, étincelles).",
+  "Kamikaze et Trouve la sortie : nouveaux dessins vus du dessus (pont en bois, caisses, barils, murs de pierre, bombe, anneau de feu ; cale avec caisses, canons et barques).",
+  "Bataille de cris, Épée-bouclier-canon et Bras de fer refaits avec de vraies images : têtes qui crient face à face avec ondes selon la force du cri, épée, bouclier et canon illustrés avec un éclat à l'impact, bras de fer qui penche selon le score, décor de cabine de bateau.",
+  "Calcul mental, Dessine et devine et Mastermind refaits : capitaine et coffre au trésor, chevalet et palette, coffre-fort avec perles et clous pour les indices, décor de cabine.",
+  "Radar, Main de chirurgien et Lancer de hache : nouvelles images vues de dessus (carte au trésor avec navire, coffre et perroquet ; objets du patient ; plancher de taverne, cible, chapeaux des joueurs, hache qui tourne, hache plantée et marque d'impact)",
+  "Dames et Othello : nouveaux plateaux HD vus du dessus, pièces d'or et d'argent avec couronne, perles noires et blanches, anneau doré sur le dernier coup, plateau pleine largeur.",
+  "Jeux plus naturels au toucher : petite vibration à chaque appui, plus de double compte à rebours (billes, Kamikaze), boutons grisés pendant le 3-2-1, plus de boutons de direction en double quand une manette est choisie (Canonnier, Mécha), billard sans bouton « Menu » en double de la Pause, Simon montre la bonne couleur après une erreur, présentations plus courtes (bateaux, Kamikaze, billard, tour) ; hache : viseur souple avec élan, petit « tic » quand la jauge entre dans le vert, la hache part de la main avec un élan.",
+  "Échecs : nouveau grand échiquier en bois et marbre, nouvelles pièces illustrées (pions en tricorne de pirate), case choisie entourée d'or.",
+  "Lancer de hache refait : un viseur lumineux avec pointillés (manette, inclinaison ou doigt), une jauge à zone verte pour doser la force, un bouton « Lancer ! » (ou coup de bras), l'ombre de la hache qui grandit pour esquiver, les marques des lancers précédents et un écran « Comment ça marche »",
+  "Inviter un ami sans internet marche maintenant avec l'appli déjà installée (liaison Wi-Fi directe, jeux à jour envoyés à ton ami)",
+  "Compte à rebours : « Partez ! » en français partout (plus de « Go ! »)",
+  "Nouveau jeu « Mécha du désert » : en équipe, un gros mécha à vapeur en cuivre contre des vagues de pirates, scorpions, crabes, vers des sables et boss ; Pilote + Chargeur, Conducteur + Tireur ou seul avec Rémi ; surchauffe, tir combiné, magasin entre les vagues",
+  "Nouveau jeu « Billard du capitaine » : un vrai billard sur le pont d'un bateau qui tangue (mer calme, houle ou tempête) : la table penche et les billes roulent vers le côté qui descend",
+  "Tous les menus se ressemblent : même barre en bois, mêmes fenêtres en cuir et cuivre, mêmes boutons bijoux et nouvelles icônes rondes, du menu principal jusqu'à la fin de chaque jeu",
+  "Un seul menu Pause dans tous les jeux : Reprendre, Recommencer, Manette, Règles du jeu, Quitter la partie",
+  "Rémi parle dans la barre du haut : il ne cache plus jamais le jeu, les boutons ou les jauges",
+  "Choisis ta manette dans les jeux où l'on penche le téléphone : pencher, un levier, deux leviers, flèches, glisser le doigt, ou une manette Bluetooth branchée",
+  "Calibrage à n'importe quel angle : tiens le téléphone à plat, penché ou droit, appuie sur « C'est ma position », puis penche à partir de là",
+  "1, 2, 3, soleil : corrigé, le téléphone ne croit plus que tu bouges quand tu es immobile",
+  "Course de billes : la bille est en 3D et tourne dans le bon sens, la piste a du relief, la caméra suit les virages et la chute est réaliste",
+  "Main de chirurgien refaite façon Docteur Maboule : même opération pour les deux, toucher un bord coûte 3 secondes, le plus rapide gagne",
+  "Échecs, dames, Othello, puissance 4, morpion et bataille navale plus beaux : plateaux en bois et cuivre, pions en or et argent, pierres précieuses, sabres et cordage, vrais navires",
+  "Jeux de cartes plus beaux : cartes peintes de pirates, quatre dos au choix (bouton « Dos »), retournement en 3D, jetons de mise au blackjack",
+  "Simon à deux et Jeu des couleurs : boutons en vraies pierres précieuses nettes, avec une forme gravée dans chacune",
+  "9 musiques de pirates qui s'enchaînent toutes seules, et un bouton « Morceau suivant » dans Réglages",
+  "Pendant un chargement, seulement un petit rond qui tourne en haut à droite ; les petits messages s'affichent dans la barre du haut et ne cachent plus rien",
+  "La fenêtre de mise à jour attend la fin de la partie pour s'ouvrir",
+  "Inviter un ami sans internet : il flashe deux codes et joue sans rien installer (demande la nouvelle installation de l'appli une seule fois) ; lien à usage unique, rien ne reste chez lui"
+ ],
+ "files": [
+  {
+   "p": "css/style.css",
+   "size": 23213,
+   "sha": "acdf59db97674ab3d0192ba1f02e3e477308473d6b3550a0168a7140e54274a9"
+  },
+  {
+   "p": "img/art.webp",
+   "size": 444854,
+   "sha": "3113030f273d3a44915cd3d64426a1eba849eb6c188e39bec5106f2605ae1220"
+  },
+  {
+   "p": "img/av/astro.webp",
+   "size": 12078,
+   "sha": "e1ec2aac31be09422a5de21640c6af66f7997aa7922468b462cec3db96485e69"
+  },
+  {
+   "p": "img/av/chat.webp",
+   "size": 12894,
+   "sha": "a453794dabf920adf217b2a823fba364bc30ca1d9518f1d9f7833d09f71be696"
+  },
+  {
+   "p": "img/av/dino.webp",
+   "size": 16366,
+   "sha": "68b7649c817e4689622cbf423e9c7a5e6ae660afa7b8e7b2f91acd3de2407eb5"
+  },
+  {
+   "p": "img/av/fantome.webp",
+   "size": 17768,
+   "sha": "6de7a178cb37cc1ba926854c7b38274bd966c9d42b77e02f8428df9641bdb846"
+  },
+  {
+   "p": "img/av/lapin.webp",
+   "size": 14264,
+   "sha": "f08f80d1f2e0de6afc7ea3007279473a45eee5711cf5a4ea4d4174ebfb6127f8"
+  },
+  {
+   "p": "img/av/ninja.webp",
+   "size": 11722,
+   "sha": "179a875b7ee6fbfd97360e65aecf877c1d2580b38934a9a7661b496a8c470a14"
+  },
+  {
+   "p": "img/av/pirate.webp",
+   "size": 12482,
+   "sha": "e92b969a9e46dc120dce1abff2b396e665db633b1872d42feff77df51387b517"
+  },
+  {
+   "p": "img/av/renard.webp",
+   "size": 12778,
+   "sha": "0111c339f0ddba92655b1dd24deb38b21417ffe62b74f0c7d2b83043ff8bf8d7"
+  },
+  {
+   "p": "img/av/robot.webp",
+   "size": 11454,
+   "sha": "8b14c57b54a7c2dc4670e5163c29d5c8d4e22fed4852f5be96cab327f4f72969"
+  },
+  {
+   "p": "img/av/sorcier.webp",
+   "size": 12288,
+   "sha": "c99bfe0b877633e6dc9bb3f434612bf8c9f1a7117b4dddc6629ae4492c8f29e4"
+  },
+  {
+   "p": "img/bg/deck.webp",
+   "size": 37248,
+   "sha": "9efee8ec14abcc5240d9162b213a1726d6f96bd246768b9de3dc803009a74e9f"
+  },
+  {
+   "p": "img/bg/forest.webp",
+   "size": 35630,
+   "sha": "c5d33e43fe7096111575e7ae47863e6dfac005dce40b294eb70d80da5b9a5788"
+  },
+  {
+   "p": "img/bg/island.webp",
+   "size": 39750,
+   "sha": "5914094f09df5989021bfdb9b59b806f43138279ebcf809586067d757aa4f7b6"
+  },
+  {
+   "p": "img/bg/radar.webp",
+   "size": 11732,
+   "sha": "681e3233c1992fee2c6f6a599d6ff0ede9f35eb0998af45cb90a1cce866b3045"
+  },
+  {
+   "p": "img/bg/space.webp",
+   "size": 19260,
+   "sha": "8ff6878a75fa9f70497898e9b0ce58e80850d0ae35a202fafb2211e92111ab4a"
+  },
+  {
+   "p": "img/bg/storm.webp",
+   "size": 26756,
+   "sha": "86de7550106ccfbe5609e3769812c78ac803224852688559d520953b92b30b25"
+  },
+  {
+   "p": "img/bgm/billes.webp",
+   "size": 9848,
+   "sha": "e791cfaf506717c90e8abda9615fd9247723b145e3a54604562bf0e9e287ce06"
+  },
+  {
+   "p": "img/bgm/chirurgien.webp",
+   "size": 11596,
+   "sha": "54b1b35a06c039d8ed03eb3dd1c4b3b07d13f65123693fa2acea523e219354c6"
+  },
+  {
+   "p": "img/bgm/cris.webp",
+   "size": 6846,
+   "sha": "62510b1a1f7303146bd66fffa1957f00ea2f6246acfe19b48d605bd2559f627e"
+  },
+  {
+   "p": "img/bgm/dessin.webp",
+   "size": 12208,
+   "sha": "f405a2a5564d041bea980746bfb3b078ea9642b9579da1cea7adee829636f1a7"
+  },
+  {
+   "p": "img/bgm/pas.webp",
+   "size": 12832,
+   "sha": "15dc4a9fc478141533dca920c887ac1f53404f4034a8dbb27128c8d2f0208f92"
+  },
+  {
+   "p": "img/bgm/patate.webp",
+   "size": 10988,
+   "sha": "809c5b43a4c44b9e8534d5794715f9d94b0e638558708fdfacd994c6c144de82"
+  },
+  {
+   "p": "img/bgm/simon.webp",
+   "size": 9616,
+   "sha": "7203ad19fc7294bce5b29c3d8f4f7e67604746ff1e614ca256fec3f91d3a70bb"
+  },
+  {
+   "p": "img/bgm/soleil.webp",
+   "size": 12134,
+   "sha": "08346c9a60829fe6efb20bb93e8e6ca5fa885ad20f5fb6b51bfc25ad547ce1ae"
+  },
+  {
+   "p": "img/billard/boussole.webp",
+   "size": 6878,
+   "sha": "4efc80c12b5c3089e7649898bd13968226a31e86e1db8dd23174344277d496af"
+  },
+  {
+   "p": "img/billard/corde.webp",
+   "size": 8522,
+   "sha": "0bfccdcf7a305a057dc7beee841dc39d2db4b1f1deb61c55445351884b480bf0"
+  },
+  {
+   "p": "img/billard/craie.webp",
+   "size": 1290,
+   "sha": "2d875a381795415a4fed16c603002b59d28513aa4d4f9fb02d8a93570c099a85"
+  },
+  {
+   "p": "img/billard/mouette.webp",
+   "size": 4152,
+   "sha": "a16eeb776c45b0b8a86dbce61fb6ba0bf7d27cd17b3abd1f857937e7c4240c58"
+  },
+  {
+   "p": "img/billard/planches.webp",
+   "size": 9190,
+   "sha": "9a63f80bb6ecfc436f3dd7d202c4f2601f573793b5b47bb28d1974f649495cee"
+  },
+  {
+   "p": "img/billard/queue.webp",
+   "size": 1772,
+   "sha": "bf088be0cf9344c425cc7e353ee26ff5624a87de5d28745d69091208452d21d8"
+  },
+  {
+   "p": "img/billard/table.webp",
+   "size": 43468,
+   "sha": "87460c6161757bd8ee2e22bc50a9c8963c78ff031361dc90fd9d5e7e72d93636"
+  },
+  {
+   "p": "img/canon-fond.webp",
+   "size": 43802,
+   "sha": "8b67b650df06528d09022a057e4f442226e8f216a156c961ba92324b9c5603c7"
+  },
+  {
+   "p": "img/canon.webp",
+   "size": 142618,
+   "sha": "b58014a4d84c1d3eb1f3b55e52e3e57c44680058341b7aad57f8090afc5beaed"
+  },
+  {
+   "p": "img/cartes/A_carreau_roi.webp",
+   "size": 12724,
+   "sha": "483264be5e919dfa0b9c338364f8c6b85448c952be20b8c23f530f4bf47a7356"
+  },
+  {
+   "p": "img/cartes/A_carreau_valet.webp",
+   "size": 12370,
+   "sha": "3e4da2f14c0e60dbb474c71405e2598403670cd15783c9c26f6e77c41ddc55a3"
+  },
+  {
+   "p": "img/cartes/A_pique_valet.webp",
+   "size": 11844,
+   "sha": "50c19ab6a4ffe4ab5c4a490a666ecddc7fadc28cc52d1cbfa5c4e85f34fed131"
+  },
+  {
+   "p": "img/cartes/A_trefle_dame.webp",
+   "size": 11818,
+   "sha": "eae4e1666886bfda3d3ba7d81b1a4340819beeaef7d9a4d01d72902fe7a362db"
+  },
+  {
+   "p": "img/cartes/B_coeur_dame.webp",
+   "size": 16808,
+   "sha": "5fb19f8d669af281b20a86e0f47ab61e437a8c76c1955ed60843be6c6dd0dba7"
+  },
+  {
+   "p": "img/cartes/B_coeur_roi.webp",
+   "size": 17082,
+   "sha": "93dc393d9de490da38a14d4f20452910927c561298a679648ca87ed6be4a2d8a"
+  },
+  {
+   "p": "img/cartes/B_coeur_valet.webp",
+   "size": 14592,
+   "sha": "d3f3578b66341b2bc21b22a81d90c1c21961414cf12b53535aea18231e712deb"
+  },
+  {
+   "p": "img/cartes/B_femme_bordeaux.webp",
+   "size": 17242,
+   "sha": "18d6e7db2d8f8efc6b5b9c661d43ff78bec8a2b09a1aeedc603175d3226a06f9"
+  },
+  {
+   "p": "img/cartes/B_femme_violette.webp",
+   "size": 15094,
+   "sha": "94f9679b1ef2331074c7809436374f38c4dabd4175a9cd8d016988418f804438"
+  },
+  {
+   "p": "img/cartes/B_garcon_bleu.webp",
+   "size": 14228,
+   "sha": "829821759e4a120b5a3c9fe507da6e5c4cfb6351bae3a8942b870f5db2c0d47d"
+  },
+  {
+   "p": "img/cartes/B_vieux_bleu1.webp",
+   "size": 15148,
+   "sha": "9ad3c70b2e3ea5d06e067149831ae58dff6367b9dd07c72d406375b7ec022f59"
+  },
+  {
+   "p": "img/cartes/B_vieux_bleu2.webp",
+   "size": 14970,
+   "sha": "af7c645b66fdc324ca4a0c67daf8eda1941f910009f323d970cfdd087bb635e0"
+  },
+  {
+   "p": "img/cartes/as_carreau.webp",
+   "size": 12580,
+   "sha": "b2fe0a11ce798e4f189b7d46343fc0054383b0e4f8f93528dc92947bb1f5103f"
+  },
+  {
+   "p": "img/cartes/as_coeur.webp",
+   "size": 13376,
+   "sha": "aa1464450857f38f0ca7c5cf0133c6dc178e10a6dccfcba19df58b852f7aa45b"
+  },
+  {
+   "p": "img/cartes/as_pique.webp",
+   "size": 11348,
+   "sha": "650fe03eef5aee81e7d892ffb9e1155f50c01002e7870280f2b081e2774c37d7"
+  },
+  {
+   "p": "img/cartes/as_trefle.webp",
+   "size": 12702,
+   "sha": "80c90d248cf304e8af6379bf6e0583dbbe9e199e89d16a01a4bdccea445c068d"
+  },
+  {
+   "p": "img/cartes/dos_boussole.webp",
+   "size": 17748,
+   "sha": "ac3eebaff5dad334ddd71a39adef9457d7815fedab6e91b8f79131f13e9c6bc8"
+  },
+  {
+   "p": "img/cartes/dos_carte.webp",
+   "size": 20046,
+   "sha": "ef495977701d1c4be97fbcb8ca3412da0974eaefcfcbb626513daf32091f3bba"
+  },
+  {
+   "p": "img/cartes/dos_crane.webp",
+   "size": 16028,
+   "sha": "e38d96a35a8dada435a1532232f56f246fabcb302e06afb489bf17bd5c296262"
+  },
+  {
+   "p": "img/cartes/dos_navire.webp",
+   "size": 18070,
+   "sha": "7a65d604fd4f92742781e99fecf79b8b58820c4e76ba63587d95a8c82c8da942"
+  },
+  {
+   "p": "img/cartes/jeton_argent.webp",
+   "size": 10722,
+   "sha": "1f8627ec87bcbac39c56254dd6d9fa5190ad17a202e1b1f16b42c7b216aaea87"
+  },
+  {
+   "p": "img/cartes/jeton_bronze.webp",
+   "size": 11082,
+   "sha": "66a56a0298e77c2a62e7d9f2c31bd038bd548d2a0810a71e9b909f69bbb1f17b"
+  },
+  {
+   "p": "img/cartes/jeton_or.webp",
+   "size": 11410,
+   "sha": "6ceac2711b3b8217f9cf7d84b77a634d560852d93e1ed6f40d1487104b5b3e6a"
+  },
+  {
+   "p": "img/cartes/jeton_perle.webp",
+   "size": 9018,
+   "sha": "0a668b146ccffbabb9fcbce1c8f53705ddafdfbaf84423b53e654556b7934aa6"
+  },
+  {
+   "p": "img/cov/bataille.webp",
+   "size": 3894,
+   "sha": "f657b1b621d13e11fc7e3dd135abb1cbec5283f48e8c71364383a9b192acb2ac"
+  },
+  {
+   "p": "img/cov/billard.webp",
+   "size": 10432,
+   "sha": "698584aa2e070210f3dddc55c728c3d82349e071dd46184060adac15d605bf01"
+  },
+  {
+   "p": "img/cov/billes.webp",
+   "size": 10492,
+   "sha": "4c53aef77908f66a243843af94bc6b4f7cc1bac92d9c1b178c2f6fd0600e1f41"
+  },
+  {
+   "p": "img/cov/blackjack.webp",
+   "size": 3862,
+   "sha": "ce2c4db3bb0bc7605871cb8d04d52420425dc35671085ab0847936b0b98aa691"
+  },
+  {
+   "p": "img/cov/brasdefer.webp",
+   "size": 4198,
+   "sha": "6e7ae9dcd6edadd32e3ab5ff1a0dd5839400537d74cac592e54cc747ac33b68d"
+  },
+  {
+   "p": "img/cov/calcul.webp",
+   "size": 2926,
+   "sha": "19f174c8fa1ed4b098b99b19f7d3cd9e66bde24512366b8328eec3e03ef4818b"
+  },
+  {
+   "p": "img/cov/chirurgien.webp",
+   "size": 7062,
+   "sha": "de5992b07589ba8b3846115dd52bdc90340ee418ef76e13b2409d570dc3281d2"
+  },
+  {
+   "p": "img/cov/couleurs.webp",
+   "size": 4320,
+   "sha": "174dc23e83ff894649813656c49f51d22b479fab84ea27f893eb5e4a8d11638f"
+  },
+  {
+   "p": "img/cov/cris.webp",
+   "size": 9326,
+   "sha": "d149bdfa2ee80f0794d19cf3038bb09ba0607162d3aa8caaa2ca5f12e9e9289b"
+  },
+  {
+   "p": "img/cov/dames.webp",
+   "size": 3230,
+   "sha": "9adf6417eb4514176b68dd05fbecdffd1f9e33694dada332ee7918ccab9018df"
+  },
+  {
+   "p": "img/cov/dessin.webp",
+   "size": 12010,
+   "sha": "84f9568b31b4e165710c9f3d5105d280dab946f989ea85e321aca0d7243b9d09"
+  },
+  {
+   "p": "img/cov/echecs.webp",
+   "size": 3412,
+   "sha": "46d7de4135cce97551955a6093a743d15f4a4ccfdc9822fafa3fea91308e190a"
+  },
+  {
+   "p": "img/cov/epee.webp",
+   "size": 13538,
+   "sha": "ee6bfdea4d15b0a8afefb1588b9ac17f92892ba0bedc7797acab3d5682e98ddb"
+  },
+  {
+   "p": "img/cov/familles.webp",
+   "size": 3562,
+   "sha": "10904d52e15d94a17002db15875a91c7ecc57d8efe8f38482809c7413a165346"
+  },
+  {
+   "p": "img/cov/foret.webp",
+   "size": 12512,
+   "sha": "03e275a963d5e868ac5b6ec22ea6f2edbd25b3a037417bfaa76eea05b31cc8c0"
+  },
+  {
+   "p": "img/cov/hache.webp",
+   "size": 3994,
+   "sha": "8ca9fd608b07a48c7585a6a7602704c0fe0733f111c3583ef76298d040ef2ba7"
+  },
+  {
+   "p": "img/cov/kamikaze.webp",
+   "size": 3620,
+   "sha": "90acbe6fb16f85babca887f76bee1d98ebc00931f08a7dc2a8b0901638fc6aff"
+  },
+  {
+   "p": "img/cov/mastermind.webp",
+   "size": 4178,
+   "sha": "a55e03d943faf078e76c19ee8ccdaf3a8ee263966aa435863351a33272e0c672"
+  },
+  {
+   "p": "img/cov/mecha.webp",
+   "size": 7126,
+   "sha": "38221ea970ce39c5b06f8ee0fadd1e27cb3dece06230349cc0de4d1ec2f9e08d"
+  },
+  {
+   "p": "img/cov/memory.webp",
+   "size": 3896,
+   "sha": "5bce45589e025ca6d90eb5da9f652dccaa020c4df1e72cffb67b69e823669360"
+  },
+  {
+   "p": "img/cov/missiles.webp",
+   "size": 5618,
+   "sha": "995f3b450564037b3cff992da43741f88b8bb285988f1513eec8a4e069155cf6"
+  },
+  {
+   "p": "img/cov/morpion.webp",
+   "size": 3108,
+   "sha": "41d8de75c535d2e2924c712916643de1e19aa7c53558b355f30f283a300d73c7"
+  },
+  {
+   "p": "img/cov/navale.webp",
+   "size": 3774,
+   "sha": "aaf94f5f10130d90bfa2cfa6a95db66b2bc95202a3ca4c49ee7548f17ae2bb2d"
+  },
+  {
+   "p": "img/cov/othello.webp",
+   "size": 3544,
+   "sha": "a50fb7715f961fe579b14ba7bbe3a41a8afeeebe791367875e4628cdf8a6884d"
+  },
+  {
+   "p": "img/cov/pas.webp",
+   "size": 5880,
+   "sha": "78fbd8948bb750f6098a0f64b7f496b175b623536677e94c6854ec5f3b298788"
+  },
+  {
+   "p": "img/cov/patate.webp",
+   "size": 5288,
+   "sha": "af43c7559a6d04c31ef9e452dcb9701eecb8b59b6dfe753a42134791d2e382bc"
+  },
+  {
+   "p": "img/cov/pfc.webp",
+   "size": 4816,
+   "sha": "5a221cc55052335f25ca296994e30c9a2f1d2c8f01190411375bcba63c160d67"
+  },
+  {
+   "p": "img/cov/pointeurs.webp",
+   "size": 4274,
+   "sha": "f54f38c64b388cb446b7c3600cb011e6288968a760de7ce121618dc503cd1567"
+  },
+  {
+   "p": "img/cov/puissance4.webp",
+   "size": 4836,
+   "sha": "715cf1ef14060578b42851e6bee455e5e5b96bbc491e56800fb57dc44d0f0046"
+  },
+  {
+   "p": "img/cov/radar.webp",
+   "size": 6674,
+   "sha": "f09f775246f8d4413fb4a2f7074945365993acab672ef288c345cb079f134798"
+  },
+  {
+   "p": "img/cov/simon.webp",
+   "size": 5638,
+   "sha": "cf36ed1c29f92f993833295d215bfe86d71332130d76543c3782a474f39f257c"
+  },
+  {
+   "p": "img/cov/soleil.webp",
+   "size": 9438,
+   "sha": "01ed084f3d76d4bea0ebded710bf057bcb56d859d0491c328c9d1bfd36a737e7"
+  },
+  {
+   "p": "img/cov/sortie.webp",
+   "size": 3412,
+   "sha": "176cb33c87d4f309fc8a99dff87f9a139862f0f45af5787f39f6ed38d7fd5c30"
+  },
+  {
+   "p": "img/cov/tour.webp",
+   "size": 1834,
+   "sha": "183b7ec1757f8b3affe385d7f49ed91bca735c3dce4d8a5bc2f3ab4203977988"
+  },
+  {
+   "p": "img/cov/tresor.webp",
+   "size": 10076,
+   "sha": "5ae5e5de6d01d8eebaf7efb71aac8594560a0de176db8a903ba921e6c5555f13"
+  },
+  {
+   "p": "img/cov/vaisseau.webp",
+   "size": 12642,
+   "sha": "b03f151057cb8c671fc1714e0a9397645cd57fde376e5c495daded7b322d04ec"
+  },
+  {
+   "p": "img/cov/zombies.webp",
+   "size": 5904,
+   "sha": "704662ad709cd02b763c9494e3f2842a32249afb294132e07de9ef701dfec08e"
+  },
+  {
+   "p": "img/dessus/anneau.webp",
+   "size": 1348,
+   "sha": "d2d18be3d98d9fa185c652d785baa7a7db8bf3cfc22a74fa8ff9bd9404ab2155"
+  },
+  {
+   "p": "img/dessus/avatar_01.webp",
+   "size": 5608,
+   "sha": "e1f3f7cdbd73c64388be2c334549785f0c94e6f2a5e6386f6516dadab18a89ad"
+  },
+  {
+   "p": "img/dessus/avatar_02.webp",
+   "size": 5128,
+   "sha": "81cb843c43d51290c53966a543846cae137a8d29b7391d8554ce01034ea4d55f"
+  },
+  {
+   "p": "img/dessus/avatar_03.webp",
+   "size": 5280,
+   "sha": "b992511e62cf801542cbbd21c35240d5a998c71a8bad74ca0ca871aefc0fb766"
+  },
+  {
+   "p": "img/dessus/avatar_04.webp",
+   "size": 5762,
+   "sha": "68fcc0ca84d8982ae4edf7a3b9aa41691c11c4cea17cb44903c194aa080f767d"
+  },
+  {
+   "p": "img/dessus/avatar_05.webp",
+   "size": 5224,
+   "sha": "74c5f30d3b40420d5e8adb3450bf399c916df51a2ecb1e5e682875764f9dacc0"
+  },
+  {
+   "p": "img/dessus/avatar_06.webp",
+   "size": 4526,
+   "sha": "67fcd76e284695bc657d804474cd97410a6082a6c304ef52022b54d9842177fa"
+  },
+  {
+   "p": "img/dessus/avatar_07.webp",
+   "size": 5066,
+   "sha": "f00ea1da64ca6bb19df97a89f26ce32e15a7ec0e50fb27d515670f4f68f81153"
+  },
+  {
+   "p": "img/dessus/avatar_08.webp",
+   "size": 5586,
+   "sha": "52e57c33c43a06787815840812bf39c9e1680a3f1c2be16f357a24c336ceafc5"
+  },
+  {
+   "p": "img/dessus/avatar_09.webp",
+   "size": 6226,
+   "sha": "2fa331ee7126d36b4460ba5467e38933091aeb500a8d9d90adfe884aabf62a3e"
+  },
+  {
+   "p": "img/dessus/avatar_10.webp",
+   "size": 5440,
+   "sha": "fe2ebb497e95705a61e6268ee0527f27d596304d1ac40cc5f2f77dd88a8a9e12"
+  },
+  {
+   "p": "img/dessus/avatar_11.webp",
+   "size": 5552,
+   "sha": "d7fd63fa80269f760aa0101dfa9840e02ae5f8b6279df1ca8f74e5ebee60f9c7"
+  },
+  {
+   "p": "img/dessus/avatar_12.webp",
+   "size": 4250,
+   "sha": "421f0fa9bdbb352db666c9f20e07942894c24489dd854fcce13525d15be42113"
+  },
+  {
+   "p": "img/dessus/avatar_13.webp",
+   "size": 5426,
+   "sha": "71291f094847be44fdaaaf858b06bd5aadc6e43119beefea0d3f287a90e91514"
+  },
+  {
+   "p": "img/dessus/avatar_14.webp",
+   "size": 5374,
+   "sha": "24288aea0f475bee454df1e6051dbd46469e5a4e86b8ac678c3d7df9c25c3010"
+  },
+  {
+   "p": "img/dessus/avatar_15.webp",
+   "size": 5868,
+   "sha": "99c5eae511d1714bed33a06d3ce4d2f28d3c54423962c734ba014be8d2d52c85"
+  },
+  {
+   "p": "img/dessus/avatar_16.webp",
+   "size": 6058,
+   "sha": "50e61ddfce375dd1fde6f83898f5dd88e0d12d8b2b586511110fed19e0e856ba"
+  },
+  {
+   "p": "img/dessus/avatar_17.webp",
+   "size": 5904,
+   "sha": "8e2b70c48efdb917d9061ee21209d2ede03a570eb90b21a3af1d76882fef4d64"
+  },
+  {
+   "p": "img/dessus/avatar_18.webp",
+   "size": 5748,
+   "sha": "4cd3ebb0e94b40b740e65a0e4760fb5b74ce53bb1d387df3cce0517039bd9a0c"
+  },
+  {
+   "p": "img/dessus/avatar_19.webp",
+   "size": 4708,
+   "sha": "576c188b10bc90f7daf41d589e025a9fef18cbee60baae2fd1a9ae2ab79b34f9"
+  },
+  {
+   "p": "img/dessus/avatar_20.webp",
+   "size": 5500,
+   "sha": "fde5134441ec8b80cd7c7685cb4b1eaa6088305c4f395e8dfea9820960523e26"
+  },
+  {
+   "p": "img/dessus/avatar_21.webp",
+   "size": 5560,
+   "sha": "f6ac7cb91c910c454457ebaaec5404ca1d2bafc12af4444839fcf0fb1d791d74"
+  },
+  {
+   "p": "img/dessus/avatar_22.webp",
+   "size": 5882,
+   "sha": "78a64439a278690d780a748c6aa642215142b2382b27a8c3a5ebe427f3c0795a"
+  },
+  {
+   "p": "img/dessus/avatar_23.webp",
+   "size": 5210,
+   "sha": "32eaa6896275ba037365ebe99a2ee1b30623d39d2e6bd4611d1eaadd57376e4c"
+  },
+  {
+   "p": "img/dessus/avatar_24.webp",
+   "size": 5604,
+   "sha": "7d44c461389325c08fe485b80c6bcee8c10d159b2347d4c048af82c68f5214f9"
+  },
+  {
+   "p": "img/dessus/avatar_25.webp",
+   "size": 5772,
+   "sha": "ec77d8cb84c9c79a1ee3eb75eb6a266a144a1c25b6738d51653a2168f4fe1f95"
+  },
+  {
+   "p": "img/dessus/avatar_26.webp",
+   "size": 6224,
+   "sha": "0c6cec1315cc3583cf085d9adeabd01117e09738fe017a8a5aad3192440d794c"
+  },
+  {
+   "p": "img/dessus/avatar_27.webp",
+   "size": 5442,
+   "sha": "4c62cd46babc708863161230a93b7dbfd15effc4e644a7fd425e6d5a41732735"
+  },
+  {
+   "p": "img/dessus/avatar_28.webp",
+   "size": 5146,
+   "sha": "74900d2a1b3b67c5e13addf6d9d7554e72c1935cfe0b586a61828843e14e39d1"
+  },
+  {
+   "p": "img/dessus/avatar_29.webp",
+   "size": 5344,
+   "sha": "0a29f0dba25dee69c6a76f5eda7442b8c233cda135c97f7583c3040c844633fc"
+  },
+  {
+   "p": "img/dessus/avatar_30.webp",
+   "size": 5302,
+   "sha": "d742282ae34fb896db659d1917c09ce2431f206b041e58ae02abd1b12cfc4e58"
+  },
+  {
+   "p": "img/dessus/avatar_31.webp",
+   "size": 5020,
+   "sha": "da59a5750299f1518f843bcf417f3c94adebf5051b314913794e8744bda3de4c"
+  },
+  {
+   "p": "img/dessus/avatar_32.webp",
+   "size": 5534,
+   "sha": "592b0dcd23e585daf6a953e85694f338ad82bdcfd938cafcf9403e625e351f28"
+  },
+  {
+   "p": "img/dessus/avatar_33.webp",
+   "size": 5092,
+   "sha": "b0aa34af3b8fc01b2df4f0f902a4204f5b47121331daf0d3342df7d7f0214902"
+  },
+  {
+   "p": "img/dessus/avatar_34.webp",
+   "size": 4814,
+   "sha": "cdfcd133e6a372c4fd2939401809456505fc3660b441106cbc1f3c076516c7f9"
+  },
+  {
+   "p": "img/dessus/bandana_rouge.webp",
+   "size": 4412,
+   "sha": "47bb59d3f722a3e3c4d51002972cf64cdab86fe8b6b9157cd35c29e37cd26fb5"
+  },
+  {
+   "p": "img/dessus/bandana_rouge2.webp",
+   "size": 4442,
+   "sha": "60087a783e136cd4b230df411b6acde8d5ac137da97b34e4dff7a9214176318f"
+  },
+  {
+   "p": "img/dessus/baril.webp",
+   "size": 6758,
+   "sha": "a38026d6cad986d6c3f72d4d560b1b367f8d85c9e7528b6019457e5738215f9c"
+  },
+  {
+   "p": "img/dessus/barque.webp",
+   "size": 6058,
+   "sha": "616e48c48cb3eb98164bd6f3325e296a075d93175fc3c565b07e837127bcd647"
+  },
+  {
+   "p": "img/dessus/bombe.webp",
+   "size": 5828,
+   "sha": "a628d5dd71cf0f7d15b698f78323242719a0150228cff0b951e3505da096d430"
+  },
+  {
+   "p": "img/dessus/caisse.webp",
+   "size": 4964,
+   "sha": "150e42cf4ee9f8c85dad0117439234d0d5f2de25bd52f3eda11a73e65da75b91"
+  },
+  {
+   "p": "img/dessus/caisse_h2.webp",
+   "size": 6326,
+   "sha": "dd99ebaf07ce270f1b3442ba97a9b3f018a8d6855fea6ab47b61163fdceb4a66"
+  },
+  {
+   "p": "img/dessus/caisse_v3.webp",
+   "size": 4858,
+   "sha": "132f585ac231cf532867595a8ee09af763a9bbbb7ccd4f8ff1b24d432f069b98"
+  },
+  {
+   "p": "img/dessus/canon.webp",
+   "size": 5972,
+   "sha": "c1b9764b53f497f9260b269ed8f7870e6bad8cb68a81c77bef040566283905ad"
+  },
+  {
+   "p": "img/dessus/carte_tresor.webp",
+   "size": 17308,
+   "sha": "b87f4ab50a513e4c4a6a56fcef74c9ade178c0a6698c930a529369969ac953e1"
+  },
+  {
+   "p": "img/dessus/cible.webp",
+   "size": 9710,
+   "sha": "ea51ebe096bac5bbb02be4bef971494f57742aad3cad9c41cd04739e6fbddc46"
+  },
+  {
+   "p": "img/dessus/dame_argent.webp",
+   "size": 7508,
+   "sha": "7030954591c112929ceed8c96ba41d5c24c597d8d37f44aa17d1155d30dbe98d"
+  },
+  {
+   "p": "img/dessus/dame_argent_roi.webp",
+   "size": 6396,
+   "sha": "7f64c2f048fb0698893696b7f9a69f9c6d743fe9089be8618d4e9b6a0b1d52d5"
+  },
+  {
+   "p": "img/dessus/dame_or.webp",
+   "size": 7994,
+   "sha": "4712eada0f3bdaf9beba03ffdaa9527162f50a3b7cd17368c3e2d62862938a30"
+  },
+  {
+   "p": "img/dessus/dame_or_roi.webp",
+   "size": 7182,
+   "sha": "5375d661b41f06068ce8b0d57312b48bc468db0885b9902e1badcc46b1b23aa8"
+  },
+  {
+   "p": "img/dessus/dames10.webp",
+   "size": 95156,
+   "sha": "5259b39bce50d00f0c0d85ba4c59e3ccfc45df4cf381afb4adbfa83d130c93d9"
+  },
+  {
+   "p": "img/dessus/dames8.webp",
+   "size": 85290,
+   "sha": "c22b59179e50fa941c8fda452f0fbca36758db220983090febd211046a564f0c"
+  },
+  {
+   "p": "img/dessus/dames_plateau.webp",
+   "size": 26464,
+   "sha": "5818732b531ecf64dac99ac40e79d4bebe1a5e52999f12a148b1f4f7d35a934b"
+  },
+  {
+   "p": "img/dessus/explosion.webp",
+   "size": 11986,
+   "sha": "4fac5d678fdac3cdee9d8b59c4255246f9d891f0c97698210f5f11f3fc81ee52"
+  },
+  {
+   "p": "img/dessus/flaque.webp",
+   "size": 6084,
+   "sha": "27cc9afe6746b09f027c8b2434659d0381bcc99c14c51968a654a6c5ae88105a"
+  },
+  {
+   "p": "img/dessus/hache_0.webp",
+   "size": 4900,
+   "sha": "56f8d5f7998a94278f675b9595582368c769064c869c3413280a4c42631b651a"
+  },
+  {
+   "p": "img/dessus/hache_180.webp",
+   "size": 4886,
+   "sha": "e8f4cb3ad413c78e12b388335732273cd84a57066b42e4651132e97b6799f595"
+  },
+  {
+   "p": "img/dessus/hache_270.webp",
+   "size": 4176,
+   "sha": "a6a7bb3f4ae44bf33053f6d3d00da8582baf4a583ca9adc33d8035aab0bb9e4b"
+  },
+  {
+   "p": "img/dessus/hache_90.webp",
+   "size": 4268,
+   "sha": "784962e3a37955487ed51f17705009e0e35e2a2a17599f3839c3e69a9a9fe4b3"
+  },
+  {
+   "p": "img/dessus/hache_joueur_bleu.webp",
+   "size": 6262,
+   "sha": "819cd8235aab31f3b4d7970adf5767aa4905c8a818451b82648fbb04538e8c1d"
+  },
+  {
+   "p": "img/dessus/hache_joueur_rouge.webp",
+   "size": 4642,
+   "sha": "f8b9b1d97d773b7fd46491a078fff07741a433ecae34814ec65d4155861c5ef2"
+  },
+  {
+   "p": "img/dessus/hache_plantee.webp",
+   "size": 5986,
+   "sha": "f60317510665baa574f05afb5b45cc89dc606c4dd11afecac4b945df90b39354"
+  },
+  {
+   "p": "img/dessus/impact.webp",
+   "size": 6608,
+   "sha": "bba28b2323f17b009ebd5fab662078bcda7ceb39048968df9f193227b44c7b68"
+  },
+  {
+   "p": "img/dessus/mur.webp",
+   "size": 6578,
+   "sha": "abacceea8cf8f01a1920d231132db238bade450999c1c144460557192d661c15"
+  },
+  {
+   "p": "img/dessus/obj_cle.webp",
+   "size": 3418,
+   "sha": "d88a327b529fbdd2985bbd6cd14cefd3bd9b9b74fb18eb6220d5a4fb61d093ec"
+  },
+  {
+   "p": "img/dessus/obj_cle2.webp",
+   "size": 3582,
+   "sha": "edd60cf193aef69d4e99277d24e219d80f56e3451e07617ed070f9e1bffc0ed4"
+  },
+  {
+   "p": "img/dessus/obj_coeur.webp",
+   "size": 2882,
+   "sha": "d6fc85425846cca5b26354fd770a464951dada799d11a176cccf03cbfcb4892b"
+  },
+  {
+   "p": "img/dessus/obj_etoile.webp",
+   "size": 4744,
+   "sha": "06a5fdd708a7042b08458fd3ddcf61d63d9e84cc69965159914ff5a55296c82b"
+  },
+  {
+   "p": "img/dessus/obj_os.webp",
+   "size": 2844,
+   "sha": "37008ec27c4a46a724782a1ff28f943a86b7a0a58eb2ed6ed16c082d4108db6e"
+  },
+  {
+   "p": "img/dessus/obj_papillon.webp",
+   "size": 3438,
+   "sha": "699458e166a081efafe6c97772328ea200d14e7b68f439f3428c59bcc60c54f6"
+  },
+  {
+   "p": "img/dessus/obj_poisson.webp",
+   "size": 3298,
+   "sha": "9925f5dfe7cc5ce70ea32e00c0299c0e709a6a50d7187823300da3775a9a2b20"
+  },
+  {
+   "p": "img/dessus/obj_poisson2.webp",
+   "size": 3788,
+   "sha": "2e7153bf34001b5a091888677d9a8d90ef4e7114b0f2f3e6209b5e6a64334d2d"
+  },
+  {
+   "p": "img/dessus/othello8.webp",
+   "size": 56682,
+   "sha": "6d9860e2a843a84025868ad87852fc0c57505e2e5a8c0c95ee7ffbc0b03d5d4f"
+  },
+  {
+   "p": "img/dessus/othello_plateau.webp",
+   "size": 7654,
+   "sha": "a40784ceb719e50db520ff0163df07f264671236ad57954526a9bc782185517a"
+  },
+  {
+   "p": "img/dessus/perle_blanche.webp",
+   "size": 1654,
+   "sha": "90b986c2f9d5b222d21e355d92ae77eb3cffc52484db411c42bdda0d124f24b1"
+  },
+  {
+   "p": "img/dessus/perle_noire.webp",
+   "size": 1390,
+   "sha": "ea4b878d629ed721c16914de67747d977224297962a1288e1ce36b490b945c3f"
+  },
+  {
+   "p": "img/dessus/petite_caisse.webp",
+   "size": 3556,
+   "sha": "4390fe5ad3e9b111809a2fe039d85cfc4f88f290d3af30bfa7e9e88fe3d07f58"
+  },
+  {
+   "p": "img/dessus/pince.webp",
+   "size": 8046,
+   "sha": "3d3eb1aa3ddf76924adc86ce93cd1dfcf13e865f9f0feb4c4a5d81afac35f636"
+  },
+  {
+   "p": "img/dessus/pion_coffre.webp",
+   "size": 3720,
+   "sha": "898ead04cf3e4cf654b8747cecea757b79b676c1134596413d958b4e0f9905b9"
+  },
+  {
+   "p": "img/dessus/pion_coffre2.webp",
+   "size": 4566,
+   "sha": "5020ee8245e772286cac8d268785a9d600c27d9603938619565f8a59190d8da7"
+  },
+  {
+   "p": "img/dessus/pion_navire.webp",
+   "size": 4076,
+   "sha": "1c26794d313c0cb264f32d3120c75946162adc55298369fd498696b2bc9ddc4a"
+  },
+  {
+   "p": "img/dessus/pion_perroquet.webp",
+   "size": 3876,
+   "sha": "04373cdb7fd1ebcaa4ad987ef66507cd8c67d669e14192bb87b9d75a8afa33e1"
+  },
+  {
+   "p": "img/dessus/pion_perroquet2.webp",
+   "size": 4078,
+   "sha": "b1f6f58cfbf54bbbdb1a07d700c775eb4e858c8549f6b09d6402da13463493a6"
+  },
+  {
+   "p": "img/dessus/plancher_cale.webp",
+   "size": 4778,
+   "sha": "2812d522677e391e8b137fe730028c648445d0914ddfac2432dd06f27451d636"
+  },
+  {
+   "p": "img/dessus/plancher_taverne.webp",
+   "size": 15012,
+   "sha": "3aae9a9bb4c1abf6d6c07f6a66f0d80ebb99862983e2425f35ceebeec8648708"
+  },
+  {
+   "p": "img/dessus/pont.webp",
+   "size": 6208,
+   "sha": "870a10027c33057123fdb1e289f1d88d55b58319bef662c04ff597ef13ca8686"
+  },
+  {
+   "p": "img/dessus/sortie.webp",
+   "size": 3950,
+   "sha": "5cde69d86493f17815288ebb5b9f6229779544801d546e86486dc28bc0c07772"
+  },
+  {
+   "p": "img/dessus/sortie_ouverte.webp",
+   "size": 4624,
+   "sha": "6e628698d3bdb0533e8ba6d555424e133d44a0a65c278415506cd1b4ce005e13"
+  },
+  {
+   "p": "img/dessus/table_operation.webp",
+   "size": 17296,
+   "sha": "3f0f8dd28c3520bf1702af9f9b852b039acac472f5cef23de571049ba46c49d1"
+  },
+  {
+   "p": "img/dessus/tete_a.webp",
+   "size": 3996,
+   "sha": "5190e6418976ad85b5225c53077a6bd5bef8e23d2c16a2e81dbc96423b74e8c8"
+  },
+  {
+   "p": "img/dessus/tete_b.webp",
+   "size": 4468,
+   "sha": "c99475a8f4908c4a74796c8be902bf964f1beef977c4f40e2a6b74e3ca3bc13f"
+  },
+  {
+   "p": "img/dessus/tete_bandana.webp",
+   "size": 4136,
+   "sha": "377fadacdaae3abb29832f71aada9ad89ba02d095ccc89b4a192e82d21ab8290"
+  },
+  {
+   "p": "img/dessus/tete_c.webp",
+   "size": 4824,
+   "sha": "e0f250f0aad95249257cc3c67549b9c754e62cb25f1aafb20f1c3ba965f381e5"
+  },
+  {
+   "p": "img/dessus/tricorne.webp",
+   "size": 5544,
+   "sha": "1f0621b831da4ad4dd83b5e4f9b9331632a272d65f2f259413e5a1f6c0b3e036"
+  },
+  {
+   "p": "img/duel.webp",
+   "size": 162152,
+   "sha": "211864fc6ebe08c673ef01f607f8f63fca1562d2fc8dcd93a60cfa3d1b55f134"
+  },
+  {
+   "p": "img/echecs/bB.webp",
+   "size": 9178,
+   "sha": "58bc6ae64405838bc2aa068421f8fa631c4d40e9200f814321fb2e55ca58f6be"
+  },
+  {
+   "p": "img/echecs/bK.webp",
+   "size": 10154,
+   "sha": "88d22a2c8b3e95c3d5e8912ca20618eab085895ece5ef4d9e79990f7effb1196"
+  },
+  {
+   "p": "img/echecs/bN.webp",
+   "size": 9720,
+   "sha": "1bc95a7061ee342e61da8db59483ac5b373361d6126df177f035aeef615c3a91"
+  },
+  {
+   "p": "img/echecs/bP.webp",
+   "size": 7962,
+   "sha": "dfeba1dbb88ef5a09fb3c357b208f7f68531125652db32c8903da1127a5b8d77"
+  },
+  {
+   "p": "img/echecs/bQ.webp",
+   "size": 9184,
+   "sha": "d035d57c1952c33d9ce669b4f9bf0facc2c5353c0fdc3e6d113e1c3217ddd552"
+  },
+  {
+   "p": "img/echecs/bR.webp",
+   "size": 8164,
+   "sha": "0b0e1de606afc2d54b5d5060440decca4bd27773a4753ee34ff39f87ed43d1ea"
+  },
+  {
+   "p": "img/echecs/cadre.webp",
+   "size": 1662,
+   "sha": "adf4d5989057846f99648b8ba3ea0876970aa154cd06fbef8fc28af9ee4e796e"
+  },
+  {
+   "p": "img/echecs/plateau.webp",
+   "size": 87706,
+   "sha": "a87eeeda1fcef92e02b76a46db996f1e4664baaf88850ab35d720b1b000db9c8"
+  },
+  {
+   "p": "img/echecs/point.webp",
+   "size": 1124,
+   "sha": "09e964d4e64682a17934bdb6dfd71299c6641464d122bf0746ee869278eead2a"
+  },
+  {
+   "p": "img/echecs/wB.webp",
+   "size": 11254,
+   "sha": "992f82c9838f2f9931561c8ce56018f542c1a88722a8cdbcb0d82a41ddd25872"
+  },
+  {
+   "p": "img/echecs/wK.webp",
+   "size": 11810,
+   "sha": "a4086d268dd99a92095ffb1ce9965835796b46adbaca7b5fa0558c86b72107b8"
+  },
+  {
+   "p": "img/echecs/wN.webp",
+   "size": 11976,
+   "sha": "fc965aeceb1017cbf7936154a4cd7aa71c244ae25ae168faf30b9859bc8d1a91"
+  },
+  {
+   "p": "img/echecs/wP.webp",
+   "size": 9564,
+   "sha": "8c066a49b416e093112766366869eaf8d4bf5a20e48a44a20854d5a193b65f8d"
+  },
+  {
+   "p": "img/echecs/wQ.webp",
+   "size": 11286,
+   "sha": "e8b513ba779e3f45a5a83765e7afc80a51bf56cfbce4d8f7a4a73d1dff4283f2"
+  },
+  {
+   "p": "img/echecs/wR.webp",
+   "size": 12748,
+   "sha": "60f7b0516f45d2416003772d239c2989c4addb803c84d7cd56cc41651dfbc55c"
+  },
+  {
+   "p": "img/face/bloc_petit.webp",
+   "size": 4030,
+   "sha": "bd6973e6805394800d649c796c3a1e2a54eeb6c2979504adcab3ecad5b8528d6"
+  },
+  {
+   "p": "img/face/bloc_pierre.webp",
+   "size": 4808,
+   "sha": "fe413f112efdc12d10751e8713cf3d3a0e8c56a6a353e7473b02e25d30db491d"
+  },
+  {
+   "p": "img/face/bouclier.webp",
+   "size": 12144,
+   "sha": "a0c0070031300a0a06fbde153540fed5670869f47285384300a48eba3cfa8e6c"
+  },
+  {
+   "p": "img/face/boulet.webp",
+   "size": 3090,
+   "sha": "7c62ec0f2e62d07de8590e6737470e7de72ad46c452d4c0d7eb040d66b1ef8f3"
+  },
+  {
+   "p": "img/face/bras_de_fer.webp",
+   "size": 40686,
+   "sha": "969c5726282426fafcf7b299469189f32aced5931bdec5027112ba2d81fa18ea"
+  },
+  {
+   "p": "img/face/canon.webp",
+   "size": 10480,
+   "sha": "452ca0df17074d6f07d317991a9413ac2a8ee85be6df990f7aa7f37a023b3e3e"
+  },
+  {
+   "p": "img/face/capitaine.webp",
+   "size": 18948,
+   "sha": "1ef33f35c4163cd54ae05d742dae8459e9f0c90b2fa75e7ec5b049b627971db0"
+  },
+  {
+   "p": "img/face/catapulte.webp",
+   "size": 14392,
+   "sha": "5f7a0f5f00ec4c348b6d6dff7fe62a18e275980e35a757d59cad43009c2f51b0"
+  },
+  {
+   "p": "img/face/chapeau_vole.webp",
+   "size": 2970,
+   "sha": "03d62827f01e32d4aa22905a8ca38377a65b454dc742f73dd6296cd7d7538d4f"
+  },
+  {
+   "p": "img/face/chevalet.webp",
+   "size": 15860,
+   "sha": "271c8c4996376922aaf38dc03048c7c89b9f2c99993cf667770a61fac8f2f547"
+  },
+  {
+   "p": "img/face/clou.webp",
+   "size": 4776,
+   "sha": "d71db6c2ae4f229144b9004edeea678eab689a9277fe41d0b22d9dfebea1de0e"
+  },
+  {
+   "p": "img/face/coffre_fort.webp",
+   "size": 18338,
+   "sha": "e2035b3d8625adb8184da31f7d2be33308046b01ce4e9a4e7e6ffc8481215f19"
+  },
+  {
+   "p": "img/face/coffre_or.webp",
+   "size": 17326,
+   "sha": "02a347e39675a6669d1fa9619deb8297fac72b197a5408bfff48441c914fd066"
+  },
+  {
+   "p": "img/face/coureur_1.webp",
+   "size": 16190,
+   "sha": "b1dd611496ffc105c28ff2af90b6226f8d7e298fc6ae65043cf6f8b550fb0043"
+  },
+  {
+   "p": "img/face/coureur_2.webp",
+   "size": 16594,
+   "sha": "2811c3f4ba84f2a7ccff8595d69daeebee600c2568007d1189d32720f65e2e01"
+  },
+  {
+   "p": "img/face/coureur_3.webp",
+   "size": 16210,
+   "sha": "0527d848fb5e474dd9f03b33f3476b7e5bea4d198017043700519614c5ef366a"
+  },
+  {
+   "p": "img/face/coureuse_1.webp",
+   "size": 14328,
+   "sha": "ca9bd13dcf81749dcc83d5ac67b49ab22cd68ad900c020f2905b7f14c13b686c"
+  },
+  {
+   "p": "img/face/coureuse_2.webp",
+   "size": 12784,
+   "sha": "3d8229d240f94b539bbb6f98f0ce87436a7b8309f126687ecf9e14b309a4a371"
+  },
+  {
+   "p": "img/face/coureuse_3.webp",
+   "size": 12872,
+   "sha": "02ec869bc176ac998b2ae99b6f05b4281e3bc775c090ccba04b26f67e29b049f"
+  },
+  {
+   "p": "img/face/coureuse_4.webp",
+   "size": 14022,
+   "sha": "5fff3eca0f6df6fa32c4d661dba09e378f031f0bac3a803f22b365a5329679d5"
+  },
+  {
+   "p": "img/face/coureuse_5.webp",
+   "size": 14122,
+   "sha": "333067549422cac79523d884dfe2801f207efc14c08cda922b913f5b6e18f7ee"
+  },
+  {
+   "p": "img/face/cri_droite.webp",
+   "size": 14470,
+   "sha": "c9c577dd29d315ca3e21e39aa9cb1a75d72389bcda4f7da7ef17afd04e089191"
+  },
+  {
+   "p": "img/face/cri_gauche.webp",
+   "size": 15192,
+   "sha": "54f977cd673b2edbdb18ef15485b02cc2f4cdf8d9d79d31521c0d7a0319ca159"
+  },
+  {
+   "p": "img/face/decor_cabine.webp",
+   "size": 21756,
+   "sha": "4bc4448a346b38daceac75b71d1a8b7bcdf325536caf511c5388db4a65dcdcc1"
+  },
+  {
+   "p": "img/face/decor_plage.webp",
+   "size": 18972,
+   "sha": "61ffa251eed9076458dd5db42f75c07be9c1127406508ab2c705236ad69aa6c7"
+  },
+  {
+   "p": "img/face/drapeau_arrivee.webp",
+   "size": 4830,
+   "sha": "728e8e283b693cffe8a1dc35aa85767afd61dd12fff70417665e69545d3a8d65"
+  },
+  {
+   "p": "img/face/drapeau_pirate.webp",
+   "size": 5534,
+   "sha": "c4cab3f2933511868a915fdbe3f23dd6b82c59ec82e3cc65846bcdbfae0cb0ad"
+  },
+  {
+   "p": "img/face/eclat.webp",
+   "size": 5698,
+   "sha": "e09fbb577b78990c76d0049aad04844de6d854b4b63886f4db3e0a4842317ff7"
+  },
+  {
+   "p": "img/face/epee.webp",
+   "size": 7588,
+   "sha": "2b03b5c51fcce9c1c82b42e7b94d71854d56cba3f3fa49eedb75a52f49b42613"
+  },
+  {
+   "p": "img/face/etincelles.webp",
+   "size": 4286,
+   "sha": "df21d172b34426bcb57a4b52bca5a2c8f5a3348771bc5fe778f3314f2ab2be9a"
+  },
+  {
+   "p": "img/face/noix_coco.webp",
+   "size": 4648,
+   "sha": "3c0e0c7865f24393ae83bc71e4635515b8d4be4c0b4eb949e29ea5db4d504fba"
+  },
+  {
+   "p": "img/face/onde_cri.webp",
+   "size": 9570,
+   "sha": "d86fd32e10d34b27f7abb4b7feaaf380fa22e732adcc1f9411e0f656f3298570"
+  },
+  {
+   "p": "img/face/onde_petite.webp",
+   "size": 2948,
+   "sha": "5863dd7f514cea18a3003d04eecde5a0cd39c0ca827ddd93080e63c254461ada"
+  },
+  {
+   "p": "img/face/palette.webp",
+   "size": 14386,
+   "sha": "c350b9d2e13a1e521dcdb08774a040ba27ad66de65eafd788550e8790f1ab4f1"
+  },
+  {
+   "p": "img/face/perle.webp",
+   "size": 4140,
+   "sha": "4146f6bda548cfd0273c10b4d9b689d41a94f2bfc28a9968ee1a1a97f148b284"
+  },
+  {
+   "p": "img/face/petit_tonneau.webp",
+   "size": 5250,
+   "sha": "cb2f6bc8ccb346e3f8ba6c2cd9f26ecc3c465fec46ab1f97308316e8c46deede"
+  },
+  {
+   "p": "img/face/pinceau.webp",
+   "size": 5892,
+   "sha": "bb97878ce18cb7a907243fe060da63713fc874e31b26a18c545ec8a4afd87a1c"
+  },
+  {
+   "p": "img/face/pistolet.webp",
+   "size": 8418,
+   "sha": "1066c69c390ad845bcc6d8e9c836d0020164d60f9475bd145c4c95f73166370e"
+  },
+  {
+   "p": "img/face/pistolet_tir.webp",
+   "size": 17862,
+   "sha": "6234df7dc16a42116b5485d4e9d899fa0852ecdedeed9008f0599e1efb67cec7"
+  },
+  {
+   "p": "img/face/ponton.webp",
+   "size": 11504,
+   "sha": "90c42307bd4fc8dbcae44137b9a2a7d1851a0e0b672c8e01388fd057ef3e17bd"
+  },
+  {
+   "p": "img/face/poussiere.webp",
+   "size": 9938,
+   "sha": "741f604a17ecef41a75dfc59aac5550bb7624691c2229195fa9012a3dbff0241"
+  },
+  {
+   "p": "img/face/poutre.webp",
+   "size": 8056,
+   "sha": "ef345addffc7f9f5d862d3c8110727cf500f44d6d0dd185c253d2681758b3693"
+  },
+  {
+   "p": "img/face/tir_fumee.webp",
+   "size": 12164,
+   "sha": "097db0bfa9a746eb5283f35a0446d6905884ec471d88405a5d90d0d9b47312ad"
+  },
+  {
+   "p": "img/face/tireur.webp",
+   "size": 25878,
+   "sha": "f933b2b95573977b08a263c6b35f022bc91a80050bb81efab4c2d92433617356"
+  },
+  {
+   "p": "img/face/tireur_touche.webp",
+   "size": 22858,
+   "sha": "cf816f3c7da1ea0038130408fe8acebb6a5e4976c079eaf4a8f0d2ee71edb3f0"
+  },
+  {
+   "p": "img/face/tonneau.webp",
+   "size": 6212,
+   "sha": "1616b8b8a9fbe4167201ec7552d578de02b0643ca9576c1e5a65cae1d51c6edd"
+  },
+  {
+   "p": "img/logo/e1.webp",
+   "size": 14650,
+   "sha": "a1555877543a828db638a150020cd8c59641609047c41be696c353c00fc969bb"
+  },
+  {
+   "p": "img/logo/e2.webp",
+   "size": 20194,
+   "sha": "99ed8003b21031e815f7e8dff0a3e71f0a149941ad526bd6e0b9b804243b0a5b"
+  },
+  {
+   "p": "img/logo/e3.webp",
+   "size": 16426,
+   "sha": "57ca8b5ef6f08df6d642c97e10749954cfb205092b2aa65d416f06a70600e519"
+  },
+  {
+   "p": "img/logo/e4.webp",
+   "size": 21438,
+   "sha": "cf6e81ea2a2da223e62a84c20bd99645b6d5317396ee5d14bf0b91fd6b1b75cb"
+  },
+  {
+   "p": "img/logo/e5.webp",
+   "size": 36176,
+   "sha": "b1d5b36db315cd0d3b34eb5aa249cac2e7f3347fdd805a4add6b22559fdf2198"
+  },
+  {
+   "p": "img/logo/e6.webp",
+   "size": 15272,
+   "sha": "6176d2f86e0aa4c5efcafc4d809636e5aca842a00e10c0509a713b17c269ea11"
+  },
+  {
+   "p": "img/logo/i1.png",
+   "size": 28713,
+   "sha": "291690a61a4ecc3831211e3d52ca679f5d5fd606eb56fc563cb00ae632135672"
+  },
+  {
+   "p": "img/logo/i2.png",
+   "size": 29296,
+   "sha": "7df6821cc133b3b60265894e8dd3b6855f5938cd65691da7bbbadc0ca9a219b9"
+  },
+  {
+   "p": "img/logo/i3.png",
+   "size": 32465,
+   "sha": "a8c40427cfd3e8f71eadf7b91d9916aa8f9eabac4e88ca4317ce3f2e92015076"
+  },
+  {
+   "p": "img/logo/i4.png",
+   "size": 45518,
+   "sha": "33010485d982bfb8e557df38975c197c39674eb3d46329e1ffeea2b1b907af30"
+  },
+  {
+   "p": "img/logo/i5.png",
+   "size": 34650,
+   "sha": "f1c73cdc88cece476bf0c24dc7daad3579e1aeb98a3cba9ba4b49a235d5c0c9a"
+  },
+  {
+   "p": "img/logo/i6.png",
+   "size": 40252,
+   "sha": "4554131f8b19b6caef11eb16ef7a9613480c358e1b9b13c0ca48bc804ed69c2c"
+  },
+  {
+   "p": "img/mecha/boss_capitaine.webp",
+   "size": 3910,
+   "sha": "dfdec9be9019fd8baf0bb5588e7d9a4c7d017ac730692ff1e21eb4c02e0f6961"
+  },
+  {
+   "p": "img/mecha/boss_kraken.webp",
+   "size": 4482,
+   "sha": "6ff4119f8b86cdcfbe871ac68351467ede9219350b6e232d7f0212e5e2a7eae9"
+  },
+  {
+   "p": "img/mecha/caisse_bouclier.webp",
+   "size": 2182,
+   "sha": "99ccbf453d2372c2367a9ba15ffcf8f1c4a29c990166e2098ab5cc117ac989f3"
+  },
+  {
+   "p": "img/mecha/caisse_explosif.webp",
+   "size": 2138,
+   "sha": "17a75a780768c5189ae2929d7c704718ff70c39a56178bb3e06a08211e29dbff"
+  },
+  {
+   "p": "img/mecha/caisse_obus.webp",
+   "size": 2298,
+   "sha": "5b338cc274dddb87caee2cb49e85384eb1703a6ed455680301453b65a4d8a118"
+  },
+  {
+   "p": "img/mecha/caisse_reparation.webp",
+   "size": 2360,
+   "sha": "546374de21291dad92259b72b3b0ab134b4f15d4cf59078a3a45074bac1027fd"
+  },
+  {
+   "p": "img/mecha/chargeur_charge.webp",
+   "size": 3794,
+   "sha": "c7bd1475cb9fea4c8fe83c1eea16f2eb4a2972284ebc22cd55173a529f34605f"
+  },
+  {
+   "p": "img/mecha/chargeur_course1.webp",
+   "size": 2598,
+   "sha": "86130d825543d00ba0deb7c16280dd8fe5406d77dd5413bff132cca4483ed9d0"
+  },
+  {
+   "p": "img/mecha/chargeur_course2.webp",
+   "size": 2322,
+   "sha": "7cce825c6edcd2ad16d5ea0329fb82819c9e75b56ec25905013d3de65621e1fe"
+  },
+  {
+   "p": "img/mecha/chargeur_porte.webp",
+   "size": 3258,
+   "sha": "75c657bf2dc010e39a7f37c763f5e3c10aba07c5020eb02752cf000acc2ffa2d"
+  },
+  {
+   "p": "img/mecha/ennemi_cheval.webp",
+   "size": 2108,
+   "sha": "889f3f0ce0bcddd845342d3c844dde7c750e454c0ca4c353e68945820ca91002"
+  },
+  {
+   "p": "img/mecha/ennemi_crabe.webp",
+   "size": 2652,
+   "sha": "64cedab1001cf48189d7e26326186223a3dd57f7c348d9caa86818b2bea601be"
+  },
+  {
+   "p": "img/mecha/ennemi_dirigeable.webp",
+   "size": 2490,
+   "sha": "7352ecb247e19be9c7bfaf88d16e5aec5db683f109103b743b720a4caf5747fc"
+  },
+  {
+   "p": "img/mecha/ennemi_golem.webp",
+   "size": 2856,
+   "sha": "5514bebbf862be572321f17ca6d773a85b3c8785ecab8312a7b2a7957f09afb7"
+  },
+  {
+   "p": "img/mecha/ennemi_sabre.webp",
+   "size": 1646,
+   "sha": "48e26ffdc78e35823f624b64d55943987224b5e86d6d536640309511e44e479d"
+  },
+  {
+   "p": "img/mecha/ennemi_scorpion.webp",
+   "size": 3786,
+   "sha": "4285cd705aee966750948a03c50041fcfa3eeb813723f0f59e1b698e168f7d91"
+  },
+  {
+   "p": "img/mecha/ennemi_tromblon.webp",
+   "size": 1772,
+   "sha": "cb930abfdaaf5c7b9e9dd71f3d6f9ed1c8a6d825da0d6557df2cd26317f35e7d"
+  },
+  {
+   "p": "img/mecha/ennemi_ver.webp",
+   "size": 2566,
+   "sha": "e14b45c25c27abcb07069049de4461f367f7b9fb43fe02a9a426b95aa0cc34e1"
+  },
+  {
+   "p": "img/mecha/epave.webp",
+   "size": 5356,
+   "sha": "20e4b9b0da43b9239901fc85b98a72b607300d629e6c8c74a52176217db51c2d"
+  },
+  {
+   "p": "img/mecha/fx_bouclier.webp",
+   "size": 2428,
+   "sha": "72f908fe0f68c107bd9c221b149932a4c601f24288ecf1dec8fb71faed651685"
+  },
+  {
+   "p": "img/mecha/fx_vapeur.webp",
+   "size": 2090,
+   "sha": "8a691a13666130148af9f84abdbc6e55db50f5e57f73c46ce7cee538d03d7760"
+  },
+  {
+   "p": "img/mecha/mecha_abime.webp",
+   "size": 29930,
+   "sha": "d4111f71da25e2664c0878825ad73326e7696dfee3c702c99a3d44985839229f"
+  },
+  {
+   "p": "img/mecha/mecha_bouclier.webp",
+   "size": 29970,
+   "sha": "70a499d9da2b531117143a714b88db470c1e781b0fc9d9b05d3ad38266901055"
+  },
+  {
+   "p": "img/mecha/mecha_marche1.webp",
+   "size": 19612,
+   "sha": "fbbdc5d551b46785b64c6a00580ef14bbb2885391a3fdadec0bd6011cfef8f6d"
+  },
+  {
+   "p": "img/mecha/mecha_marche2.webp",
+   "size": 20048,
+   "sha": "cae34b9171fecd44e6d896829311a102c4290d93840a04874d2958f2807922c6"
+  },
+  {
+   "p": "img/mecha/mecha_repos.webp",
+   "size": 21022,
+   "sha": "37ac0ae708cefa337237628636e079c3b2bdfcae2d528c2d91e34e99e808aa07"
+  },
+  {
+   "p": "img/mecha/mecha_tir.webp",
+   "size": 22656,
+   "sha": "1529462d487fa2b35324c63f13a60ac85483020efba6833d8a07f529f9353463"
+  },
+  {
+   "p": "img/mecha/quai.webp",
+   "size": 4388,
+   "sha": "da2a049cd6bf567d1428420e2950b8b7dcc1db3ccf503fa2a1ed98a2411adc9c"
+  },
+  {
+   "p": "img/mecha/rocher1.webp",
+   "size": 3490,
+   "sha": "3ba88d7957e6a30664598217b020beb882cef91a150cc14f047c97025b4fa4ef"
+  },
+  {
+   "p": "img/mecha/sable.webp",
+   "size": 3546,
+   "sha": "698d2c8f9e04cd2ca9f7343f3b4c889accf39a4957a91366e3f2534c6352dbb4"
+  },
+  {
+   "p": "img/menus/barre_titre.webp",
+   "size": 14966,
+   "sha": "0497cdad8b22e00803e5636249ee9ed5b78735787f48e7212f9f51828b6efeab"
+  },
+  {
+   "p": "img/menus/btn_bleu.webp",
+   "size": 2290,
+   "sha": "be14a87c0fc803ca0220c7f4fefda9774c4f6a123659f8dc8fae606c71e00957"
+  },
+  {
+   "p": "img/menus/btn_bleu_appuye.webp",
+   "size": 2170,
+   "sha": "69494d626d034a79e51f9e073cd18a5b6d2f024f06dc6f922faef5840895bd6a"
+  },
+  {
+   "p": "img/menus/btn_rouge.webp",
+   "size": 2144,
+   "sha": "945dd1040fd310fb2a8b733568606acfb98527d91a9dd50d3de4a58517c9ff65"
+  },
+  {
+   "p": "img/menus/btn_rouge_appuye.webp",
+   "size": 2074,
+   "sha": "98437b0eccf7a12bd772e5eba48c02631d5ba8ec5f843f74ff37b026c9b26028"
+  },
+  {
+   "p": "img/menus/btn_vert.webp",
+   "size": 2372,
+   "sha": "ab018bc94d16215619270e8f7ce9e81643da66572888504f94203077cd2b3bd0"
+  },
+  {
+   "p": "img/menus/btn_vert_appuye.webp",
+   "size": 2336,
+   "sha": "7a7275ce00f5cf68a3074f3f5aba24dc60ebb157ed958e71e26676c354d9255b"
+  },
+  {
+   "p": "img/menus/carte_jeu.webp",
+   "size": 12792,
+   "sha": "7e7ea72a70ddaf66a799210127551319198002508c933e47d749b3f0fa951911"
+  },
+  {
+   "p": "img/menus/carte_jeu_large.webp",
+   "size": 19584,
+   "sha": "53c555a20506d1e4b96e6b7fc4e7e2be7ebcfc38bc57a175a5b1244a031e5d65"
+  },
+  {
+   "p": "img/menus/curseur.webp",
+   "size": 1570,
+   "sha": "6a6b4d8883b2c157e8d7b29f5068a80953011cd2dc7b464fec170f4a2dfaaf3e"
+  },
+  {
+   "p": "img/menus/glissiere.webp",
+   "size": 4884,
+   "sha": "36ca2f494ece53e38b062c49bbcd646b1a5282ea6f8102de8279664971120056"
+  },
+  {
+   "p": "img/menus/glissiere_piste.webp",
+   "size": 5432,
+   "sha": "7e203722b25b7ba5760e398fb4e74da537518ee1a01fcfd381a0dd8715d2b898"
+  },
+  {
+   "p": "img/menus/ic_action.webp",
+   "size": 10318,
+   "sha": "2282b6990b5241fe4157df282cadbffc8055bfc223fd888a60a6518fba0e1d21"
+  },
+  {
+   "p": "img/menus/ic_aventure.webp",
+   "size": 10840,
+   "sha": "25eae0c6bc440683dc09d47f4dd26d07aeeab6cff0f9246c1522e7ddf8db9cfb"
+  },
+  {
+   "p": "img/menus/ic_capteurs.webp",
+   "size": 10518,
+   "sha": "e93a2db12fd0389d445c9f014e65dc24009752fa8fb97f2ada4e5af6d9973985"
+  },
+  {
+   "p": "img/menus/ic_cartes.webp",
+   "size": 11342,
+   "sha": "fad34ec46ad211e271ff2d1e4790875a60e82f987cd5336762cf0ad083dde122"
+  },
+  {
+   "p": "img/menus/ic_deux.webp",
+   "size": 11638,
+   "sha": "1c941a4a5bb9bdcd288aaed3c74389785d72b5de0e77bbf7c3cfa1a74aabdabc"
+  },
+  {
+   "p": "img/menus/ic_inviter.webp",
+   "size": 10586,
+   "sha": "bc0474bf40d34e4db86c3f254176cbcf24d6e9c1440ea4f33d6233463a3a9c85"
+  },
+  {
+   "p": "img/menus/ic_maj.webp",
+   "size": 9426,
+   "sha": "c650480d16a84659535054c1b3ea5ce1492dd5ea53636def8a695bebcc0e3764"
+  },
+  {
+   "p": "img/menus/ic_manette.webp",
+   "size": 10304,
+   "sha": "5952652616591fa78e2c0d1d4d8a4dacea055c07aa4372a10db78421b86cd5fb"
+  },
+  {
+   "p": "img/menus/ic_musique.webp",
+   "size": 11320,
+   "sha": "6a0487ce5f47f63796c2e4a263db780a8af4ee2f88c2533c192bd509a1a409d4"
+  },
+  {
+   "p": "img/menus/ic_pause.webp",
+   "size": 8516,
+   "sha": "50400d4a14391cb571d1a98e2885d1d651b4dd222fde238cf8b15e03a8132661"
+  },
+  {
+   "p": "img/menus/ic_personnage.webp",
+   "size": 10326,
+   "sha": "607eb382e6b5962f61190296e3f50a079b16e7dc57d3e0500d383385f7e8cb6f"
+  },
+  {
+   "p": "img/menus/ic_plateau.webp",
+   "size": 9850,
+   "sha": "4b1b44919fab2b877b986e300120cf17f2d02f772ede586bbe05a1404a6e76cc"
+  },
+  {
+   "p": "img/menus/ic_quitter.webp",
+   "size": 11038,
+   "sha": "c6d8c71f4f4414c4a85d3896f0b156a436892aecc08aabd4fbef6552a8046721"
+  },
+  {
+   "p": "img/menus/ic_reflexe.webp",
+   "size": 9640,
+   "sha": "03ca7a11365f30e0905b665262247aec2e080a348dc134135769b771acc2cb91"
+  },
+  {
+   "p": "img/menus/ic_reglages.webp",
+   "size": 10986,
+   "sha": "5bf4fa77b34f4d3d5dbf969352eb42f283ea359919811bfc584aa1f403728b1f"
+  },
+  {
+   "p": "img/menus/ic_regles.webp",
+   "size": 10570,
+   "sha": "805e916f88a7547ad9fab56c2325099a69dea6329bd4b0ab62b5d44bb110c3d9"
+  },
+  {
+   "p": "img/menus/ic_remi.webp",
+   "size": 9936,
+   "sha": "f71bb32525402c8c1c0e964df0b2c653d62ec24cceb9d08edf8b0efccba3ab46"
+  },
+  {
+   "p": "img/menus/ic_victoire.webp",
+   "size": 11876,
+   "sha": "9e67a473e7fc0a8cbc032c3001093f9d5bb199ae281329501701b98c3c23ca7d"
+  },
+  {
+   "p": "img/menus/interrupteur_off.webp",
+   "size": 2732,
+   "sha": "e40a970ed2ccfc0e522a9edb98ae22462e467796b8f0b6fec92f6889d4b86d26"
+  },
+  {
+   "p": "img/menus/interrupteur_on.webp",
+   "size": 3090,
+   "sha": "9568f3871b02969def3e84f36d547b6b6e2d58bc965f0840badef06238982e1b"
+  },
+  {
+   "p": "img/menus/jauge_pleine.webp",
+   "size": 2966,
+   "sha": "ed991ea538a271396ac5fbd0de3e1a0481be5ad878b7c31c5ad7ed80646f0e5f"
+  },
+  {
+   "p": "img/menus/jauge_vide.webp",
+   "size": 2842,
+   "sha": "593051f5c0b009bbf61cac063f6b7118ba3d81a6affe353cc3af3394c0ab3750"
+  },
+  {
+   "p": "img/menus/laurier.webp",
+   "size": 9864,
+   "sha": "cf4918592b418038dc1a73f6f6aef83959267474473d67769fd1ccfefd0cd9fb"
+  },
+  {
+   "p": "img/menus/medaillon.webp",
+   "size": 10312,
+   "sha": "dcc3822b4da4e08a8d2bfa05c4baf70711ab44d74658e83015e158692949d6ec"
+  },
+  {
+   "p": "img/menus/onglet_off.webp",
+   "size": 2076,
+   "sha": "c018d29dd3c0d3a25d7b5b08e69b3cbcf47b9ac57a8c7067442eda96ba5f83e3"
+  },
+  {
+   "p": "img/menus/onglet_on.webp",
+   "size": 3442,
+   "sha": "398385cbca9740b4c275df18cfefa695692c4a5c21dac141a2f42f24e76dce61"
+  },
+  {
+   "p": "img/menus/onglets.webp",
+   "size": 11006,
+   "sha": "349b7bd32348f5c18c8abbc9a922774ac3caf01249e8c5549a5a9d9a6c9c4430"
+  },
+  {
+   "p": "img/menus/panneau_cuir.webp",
+   "size": 21386,
+   "sha": "cdd6b1ff7392815c9a73706bd16d773ffd48953cd38c1471a9f4792c97cdc8ea"
+  },
+  {
+   "p": "img/menus/panneau_parchemin.webp",
+   "size": 24318,
+   "sha": "902553d5c8b403032ba6dcde2d8b91747a697cb1dfed38541c6fe46ce223af9d"
+  },
+  {
+   "p": "img/menus/sceau.webp",
+   "size": 8360,
+   "sha": "2ac4eef9d8d28b2295bd080e19d1bba7bfc5cff617703bca5893737b06d5dcce"
+  },
+  {
+   "p": "img/menus/separateur.webp",
+   "size": 12540,
+   "sha": "60228c2b04231181fd5537badee7e5e02f98cbad4fa167cb9f641857cb490991"
+  },
+  {
+   "p": "img/mer.webp",
+   "size": 156014,
+   "sha": "8a8dc4d89634a31c6185bf6b2053dc6d87363632aa344f85efed71dbe8222ae7"
+  },
+  {
+   "p": "img/pirate.webp",
+   "size": 106208,
+   "sha": "cf6443ae1c5e15cce62de0c1f667a70680e598fb33c1d2fd68d8b7088cd36bd4"
+  },
+  {
+   "p": "img/pirate_me.webp",
+   "size": 96336,
+   "sha": "e37ee3e403a8eb5084904d55aab680b6e2fbab1caf8adf585aca5dcd8837a6be"
+  },
+  {
+   "p": "img/plateaux/dame_argent.webp",
+   "size": 3680,
+   "sha": "08d0d614bcdab03ad9561af124fb04ddb30c8c5cde9b2db1458367c27402ce5a"
+  },
+  {
+   "p": "img/plateaux/dame_or.webp",
+   "size": 3942,
+   "sha": "19b397acb4cb96185cbb7aca0e94cc4ec8f63f0d8efaa0ac6a8468758b6b7ae2"
+  },
+  {
+   "p": "img/plateaux/dames_plateau.webp",
+   "size": 19762,
+   "sha": "4281e03e66d7f854f4fbf4a0a6ff9585144ff74f8c00a38cf08ba093d0568b23"
+  },
+  {
+   "p": "img/plateaux/eclaboussure.webp",
+   "size": 11786,
+   "sha": "5d3abd940f0a595aed802f511a807b0c5ebaa0f6dd78886cd39fcc4b9b382af2"
+  },
+  {
+   "p": "img/plateaux/explosion.webp",
+   "size": 13536,
+   "sha": "15f1bafaaac307c1633a5af287a19867f8ed7197ea0267be226d8dfe05645c91"
+  },
+  {
+   "p": "img/plateaux/morpion_o.webp",
+   "size": 4098,
+   "sha": "3d2a4e2602f2c2f3b853ae71d40d22d8d36e1ac50f9ae25a535d734e4b903036"
+  },
+  {
+   "p": "img/plateaux/morpion_x.webp",
+   "size": 5510,
+   "sha": "787b7c20667fc8862657b26d2760f283fd5073d123eb3a39622d8b2170bb0f94"
+  },
+  {
+   "p": "img/plateaux/navire2.webp",
+   "size": 4722,
+   "sha": "5e1c128ad365f828526c97eb4b8b3b6424fd783544deb7666cb12473138630de"
+  },
+  {
+   "p": "img/plateaux/navire3.webp",
+   "size": 6174,
+   "sha": "a4d8ba64ff7e960262741ffdaf8530360cc118116b6caa102faced06d552cbac"
+  },
+  {
+   "p": "img/plateaux/navire3b.webp",
+   "size": 7354,
+   "sha": "9b4d2fdfec130d5d6b691962ef2a3efb81fc5c0d6cb9e9d199a1b427a3e47ea5"
+  },
+  {
+   "p": "img/plateaux/navire4.webp",
+   "size": 7800,
+   "sha": "5c45b71f2eea5a280473817cfbab52fef6cbcb3bca7c50417cec885e7936a755"
+  },
+  {
+   "p": "img/plateaux/navire5.webp",
+   "size": 10736,
+   "sha": "ae5df1a0b768f9bdb7204563cd84a40d97a4b16d3571d95d10acef90ff885f11"
+  },
+  {
+   "p": "img/plateaux/othello_blanc.webp",
+   "size": 2106,
+   "sha": "ff45512bdc2dbe697bddd1e043bebe8e28a9ecf14f6583ebad71c7861106fe23"
+  },
+  {
+   "p": "img/plateaux/othello_noir.webp",
+   "size": 1906,
+   "sha": "5977ae9e26702e2407e3055a4a38b89fce4415d0e50c09ab9410349511203aae"
+  },
+  {
+   "p": "img/plateaux/othello_plateau.webp",
+   "size": 12734,
+   "sha": "e6ae7925bba976f676be18344df805f86ebed00c7f14b10c45bd2943295012f9"
+  },
+  {
+   "p": "img/plateaux/p4_jaune.webp",
+   "size": 3614,
+   "sha": "5a015a9a00b9055c59a56156eac1ac160c6bcab35b890426647fe5d8e549acaa"
+  },
+  {
+   "p": "img/plateaux/p4_rouge.webp",
+   "size": 3354,
+   "sha": "27b0ac19e0a9718ccec3b3d8648d2c62790e2ba82a1fcc95bc1c1beb653ea900"
+  },
+  {
+   "p": "img/plateaux/pion_argent.webp",
+   "size": 3418,
+   "sha": "ae8e23d268b6a2357449576f02a590fb4f085c25160db17c7ecbd1d98fb724a0"
+  },
+  {
+   "p": "img/plateaux/pion_or.webp",
+   "size": 3444,
+   "sha": "889d8d57cfc2ee86674ef08ad5e10352b90134f0c2b2e462b637027471057123"
+  },
+  {
+   "p": "img/sc/01.webp",
+   "size": 18564,
+   "sha": "e822ba332e4a376ca7501787b04c5eaef24cfdf9b155a39b0efd705fb6d4392c"
+  },
+  {
+   "p": "img/sc/02.webp",
+   "size": 13520,
+   "sha": "acb151b8cd65b8dab3133d0cde984712fd3fb286f2b3071b055f2619b529926b"
+  },
+  {
+   "p": "img/sc/03.webp",
+   "size": 7350,
+   "sha": "ad7cbca3d979a1fa56235049048286ce389e611a7a0549a391037c60398dc6b3"
+  },
+  {
+   "p": "img/sc/04.webp",
+   "size": 11234,
+   "sha": "f5284af46d6917dd72da1fb05cac73bcffea18626c2a70043c26b31184d4fee7"
+  },
+  {
+   "p": "img/sc/05.webp",
+   "size": 9114,
+   "sha": "81a9861f2f92166dc65e4ca6bcd79c97eadb8f2b10cfc32fd5dbd139abbec77b"
+  },
+  {
+   "p": "img/sc/06.webp",
+   "size": 10378,
+   "sha": "84b03040cb7205ee60462cb3a3924aced8a241bead814f6dd68af7b5c96a2813"
+  },
+  {
+   "p": "img/sc/07.webp",
+   "size": 8608,
+   "sha": "86132723598e5515631b05a5b132c92eed8af7e72d57f815108e1320acca7f98"
+  },
+  {
+   "p": "img/sc/08.webp",
+   "size": 18236,
+   "sha": "3c51c0fc587b715b5a4398883a13ad324f5703c38ccc4d880c7bae6219c955f9"
+  },
+  {
+   "p": "img/sc/09.webp",
+   "size": 15228,
+   "sha": "1a9ec5697f11c88ba00155b9ce165950dac9a546b774189c397c6df968613621"
+  },
+  {
+   "p": "img/sc/10.webp",
+   "size": 16120,
+   "sha": "f93498a5d4aff05ff98a69cb640da9fb507ac71568040833ef3aeb2b4259042c"
+  },
+  {
+   "p": "img/sc/11.webp",
+   "size": 11164,
+   "sha": "6a6b7a6785a217ae8d17a67cff88879844ae9c3fa00ccc30a65e97b491420fd6"
+  },
+  {
+   "p": "img/sc/12.webp",
+   "size": 18822,
+   "sha": "3c1a8781a57572005ec3b699db6a2be698e6a854b723fd21a7ee24f3a0e5d576"
+  },
+  {
+   "p": "img/sc/13.webp",
+   "size": 14212,
+   "sha": "e806e2bd516dbc249589de559014dfd25d582d85681d1e05fb2e5acbb9677144"
+  },
+  {
+   "p": "img/sc/14.webp",
+   "size": 18062,
+   "sha": "6321e5337408940fdd537b1e508a116d3db686bd1c11f2ffb6ddd6dee2145dce"
+  },
+  {
+   "p": "img/sc/15.webp",
+   "size": 16174,
+   "sha": "d8ca1b147571890e5e41c5f98ded953416a378496a8210e3645a5d67c0abc681"
+  },
+  {
+   "p": "img/sc/16.webp",
+   "size": 12966,
+   "sha": "374eb05ff75c99367188e4f57f88e361393be67f123e56582176f24e8682347c"
+  },
+  {
+   "p": "img/scr/accueil.webp",
+   "size": 15482,
+   "sha": "abe415618d8abfd40cdf42556278191da19c2786b8bbe179bdf0396f36d523dd"
+  },
+  {
+   "p": "img/scr/appairage.webp",
+   "size": 11666,
+   "sha": "77aaaa9aeb0789c14c82d37881164bd3c53600f9f2577f0b0e7ac280c04d9660"
+  },
+  {
+   "p": "img/scr/cabine.webp",
+   "size": 21876,
+   "sha": "07ebf29a70425e260cf6f507a8be6f323946b1ddb7d1174c0a92f2c2178b1437"
+  },
+  {
+   "p": "img/scr/carte.webp",
+   "size": 14628,
+   "sha": "7c4fb15ed945e8cdcc2a8543bd26ce97c2747d785039cad48aa35292c7228814"
+  },
+  {
+   "p": "img/scr/chateau.webp",
+   "size": 13070,
+   "sha": "d2571752c1c7b720ac9d4c79eed99307865c0877b86940e578f5e81a18791582"
+  },
+  {
+   "p": "img/scr/menu.webp",
+   "size": 23768,
+   "sha": "20cb9213840059972ad28637c4e1e4eb7c8354e0684ff189c03eca5e103c05e3"
+  },
+  {
+   "p": "img/scr/porte.webp",
+   "size": 14646,
+   "sha": "45d7e6678855a232379176f906baeb0f9b9e9bb692ec5e733998bfc6844c5bd7"
+  },
+  {
+   "p": "img/scr/sousmarin.webp",
+   "size": 24350,
+   "sha": "06e80e5fc6d27467f733e5c9077265ef5c5e190556ec8f56a68de7e01d58049d"
+  },
+  {
+   "p": "img/ship.webp",
+   "size": 73292,
+   "sha": "c07ab1194bb416dbf3ec592aa335b00bed992c4e00d2bc94429013b9049c1e47"
+  },
+  {
+   "p": "img/ui/b_bad.webp",
+   "size": 1968,
+   "sha": "eb4b4334962e6c32dd6bfd0dd7236a5e697dbcfc968a4b7d7488603793730a6e"
+  },
+  {
+   "p": "img/ui/b_badP.webp",
+   "size": 1742,
+   "sha": "286e03aa538df194973c730c11ae26a92a270d9d83177cae76d43e29010e08a0"
+  },
+  {
+   "p": "img/ui/b_gold.webp",
+   "size": 2294,
+   "sha": "788b99b7d163fb2c663eea3cec0f86a9c4db36e0d2cad7ab9de74bd2cb389b5a"
+  },
+  {
+   "p": "img/ui/b_goldP.webp",
+   "size": 2132,
+   "sha": "538a01dd3d809d6e3f95c0f92c8a838783cdd9096d48d086bfbb4523915d0702"
+  },
+  {
+   "p": "img/ui/b_main.webp",
+   "size": 2068,
+   "sha": "fb208c522b23d86ed8d78c256a87ddaea480f0001a8d43e9ac6415daf1ce7596"
+  },
+  {
+   "p": "img/ui/b_mainP.webp",
+   "size": 1818,
+   "sha": "c92f34f36e930e43efe0f0381d5b7e5ff04976862ca0a2658840a25515e88885"
+  },
+  {
+   "p": "img/ui/b_off.webp",
+   "size": 1642,
+   "sha": "42869a387791d198e24999b0d55c90d9dfe5c8e8dc6b4391ee051d351408f291"
+  },
+  {
+   "p": "img/ui/b_sec.webp",
+   "size": 1552,
+   "sha": "9e24e0387c62bad932e3b9ff157bb5c7e091430bc78db9e1bdd2237551c1ec37"
+  },
+  {
+   "p": "img/ui/b_secP.webp",
+   "size": 1486,
+   "sha": "1e0f5875a8844811f6483fdbd2ae2c45958d9f497cb5f7477830012994e7e3e7"
+  },
+  {
+   "p": "img/ui/b_warn.webp",
+   "size": 2126,
+   "sha": "ecb6c48ead2920fd9cdfac3e31349956fc22d42837110566a66de06ffdab2087"
+  },
+  {
+   "p": "img/ui/b_warnP.webp",
+   "size": 1860,
+   "sha": "caeccfc20fc83415fdc256d2bf8c2cf2b8dfc79bf910e07101110bf8e7617847"
+  },
+  {
+   "p": "img/ui/bar_empty.webp",
+   "size": 1260,
+   "sha": "6986e6de97819e4f89e033c0d301da16ef4ce24d1f8a969762812a5473febb14"
+  },
+  {
+   "p": "img/ui/bar_full.webp",
+   "size": 1512,
+   "sha": "c79b53ced5032fd6de1a87809e2b00656eaea187ff7c8cf999bb1aa2c6d90e50"
+  },
+  {
+   "p": "img/ui/ic_check.webp",
+   "size": 4452,
+   "sha": "1b7d6ee3c00340d3cd8bd0a8d54a47cfa6a6c56c12167ce3af344ecf448132da"
+  },
+  {
+   "p": "img/ui/ic_close.webp",
+   "size": 4466,
+   "sha": "8744026575b0512d8964a142535449e04c43a68431d56e7c467784747ead0c29"
+  },
+  {
+   "p": "img/ui/ic_info.webp",
+   "size": 4006,
+   "sha": "f76ae931535c9332fdd7638c2e8caccff975e0a26a86217424cc2e03e2eea557"
+  },
+  {
+   "p": "img/ui/ic_warn.webp",
+   "size": 4580,
+   "sha": "619b3e0508a1071b51ed1d655f4ae0e27461f14271d296f33b0bc4c61f35e1d3"
+  },
+  {
+   "p": "img/ui/p_glass.webp",
+   "size": 3684,
+   "sha": "9bbb291835b633d4251ebb582999c29b5ddee57fab9c1a124f8fcaccb557c99d"
+  },
+  {
+   "p": "img/ui/p_parch.webp",
+   "size": 4336,
+   "sha": "eae1c23f02e2c2bf278871b9e05a5b593dc1bf42b82ba3130d2aa06ea45eab86"
+  },
+  {
+   "p": "img/ui/p_plank.webp",
+   "size": 1798,
+   "sha": "96fb09db768e403bb88cb20aa157c7406d5f473b05565bad440da25e6bcb1e39"
+  },
+  {
+   "p": "img/ui/p_wood.webp",
+   "size": 4956,
+   "sha": "4ba457b5bfc33b6c433f9d0ed380f10bdf7465e6d408f9e61a7c770dae8479b2"
+  },
+  {
+   "p": "img/ui/tog_off.webp",
+   "size": 1810,
+   "sha": "212d5a73efd104dc0bf2d71cc40c01865dfae981289fb789fed4dfe807a9ee50"
+  },
+  {
+   "p": "img/ui/tog_on.webp",
+   "size": 1940,
+   "sha": "2a4ba909afa7042b97f568fd686fadad8e022b7b24922c4f162a3daf2ce5ffd6"
+  },
+  {
+   "p": "img/ui/wheel0.webp",
+   "size": 3504,
+   "sha": "f5977584f83620a719f501e189eabf191db9e84158a6b967e0af15d770bc118a"
+  },
+  {
+   "p": "img/ui.webp",
+   "size": 515922,
+   "sha": "eaf1f942d35a2d4f73425f81a6fb54fad07034894c54e309c05b1850af59b5f3"
+  },
+  {
+   "p": "img/zombies/barriere.webp",
+   "size": 15422,
+   "sha": "1d4813d7de85a06508792258f8120810220a56fd7862ca6408cfb6fa64529582"
+  },
+  {
+   "p": "img/zombies/barriere_cassee.webp",
+   "size": 22120,
+   "sha": "0a457fc5fb61833d3ca4dd196af774325978f489f5a48490dfa96f39ebb5609b"
+  },
+  {
+   "p": "img/zombies/cordage.webp",
+   "size": 12582,
+   "sha": "4069e2ade35360bd2efd52c12d4e712e377627d7df85b119898bde1a8638c585"
+  },
+  {
+   "p": "img/zombies/enseigne.webp",
+   "size": 19644,
+   "sha": "39a1fe201f5e9f0b411124bcb510ca6e2a5bed2a325fe74a599a5b80239486dd"
+  },
+  {
+   "p": "img/zombies/fond_port.webp",
+   "size": 33134,
+   "sha": "bf4425dfca10fd7815d37265116a20de645d3b039d50de9e25360192c6ba6db3"
+  },
+  {
+   "p": "img/zombies/poutre.webp",
+   "size": 10902,
+   "sha": "dfe562fe48fb53de8cd74ee8e2c49b4be74500f823cf23a3a63d77fa980f517f"
+  },
+  {
+   "p": "img/zombies/sol_quai.webp",
+   "size": 12044,
+   "sha": "cb61ce3df0e2541594622a5dc937bee63c97ebc94ac81445983261a715c6a5f2"
+  },
+  {
+   "p": "img/zombies/z1_baisse.webp",
+   "size": 24918,
+   "sha": "5d704f9c0878c2e7c668cebde341a327bf3615cacf8f41b352525e51dbfbdffc"
+  },
+  {
+   "p": "img/zombies/z1_baisse2.webp",
+   "size": 22582,
+   "sha": "d6e11d413ed8b8fe5ba9a8a72f99f4547c32aa3ea007bf8eb6df32d7a4dd199c"
+  },
+  {
+   "p": "img/zombies/z1_choc.webp",
+   "size": 24992,
+   "sha": "b680abc86ba4b5d7a31f3e54fbadd1586ec43ee415a1bc8922c0f58aeb746324"
+  },
+  {
+   "p": "img/zombies/z1_course1.webp",
+   "size": 27226,
+   "sha": "cd8e1233c298f9ad63dea5aed020a90d600d5d315334f9b483ad0f6670f78cf0"
+  },
+  {
+   "p": "img/zombies/z1_course2.webp",
+   "size": 25868,
+   "sha": "169e3cc3809f3e076b843e9ca07d0408d7762b57e844af963378556c027020a1"
+  },
+  {
+   "p": "img/zombies/z1_course3.webp",
+   "size": 27856,
+   "sha": "43b26cc37c289421f384e9157242d3a90fa43f78075e32496f44182d1072c959"
+  },
+  {
+   "p": "img/zombies/z1_course4.webp",
+   "size": 26730,
+   "sha": "f62b029950f79cb14f432359e430d773b749a0ef2f9263423bb27c430b3b1d62"
+  },
+  {
+   "p": "img/zombies/z1_couvre.webp",
+   "size": 1476,
+   "sha": "667a486176a187b75b2e617281581bf6ebfdfd7ddf2cb3feec11b115c5dcd3a0"
+  },
+  {
+   "p": "img/zombies/z1_gros_saut.webp",
+   "size": 27090,
+   "sha": "ae7ab7a9f8ae310f8104d8753060b53fc82a545eacef014af467183fe9faeb23"
+  },
+  {
+   "p": "img/zombies/z1_revisse.webp",
+   "size": 25740,
+   "sha": "45c1582fa087f4205983db893be68e7fdc5913079001997b7682e60e3b55da34"
+  },
+  {
+   "p": "img/zombies/z1_sans_tete.webp",
+   "size": 15476,
+   "sha": "35756486de4997d78bebfe8d974d93ccb55bf2bb8573dcc6135b82e479235c4a"
+  },
+  {
+   "p": "img/zombies/z1_saut.webp",
+   "size": 19084,
+   "sha": "1eb8f9cc5bdf1ff8e6255ab3dde52a8e80323af3ab5b59ef8f87ae085aa44677"
+  },
+  {
+   "p": "img/zombies/z1_tete.webp",
+   "size": 6756,
+   "sha": "cc4aa90cf52d9151120af6196138844633834e8d1c46eaf4e3076e5f6a3ccc66"
+  },
+  {
+   "p": "img/zombies/z1_tete_vole.webp",
+   "size": 7110,
+   "sha": "84f072eb908934ec2c6757cc8f999f05c735543e8541b6dc20b40e7cb3e4d801"
+  },
+  {
+   "p": "img/zombies/z1_trebuche.webp",
+   "size": 30936,
+   "sha": "66cdbf497290cb056582f73084a41f33e2d5a7a0d175d26dbc626d99819f6080"
+  },
+  {
+   "p": "img/zombies/z1_victoire.webp",
+   "size": 30370,
+   "sha": "0769be06f02450716f6a7355caee7505091a43d76003bc1ef4746ae9a67bc796"
+  },
+  {
+   "p": "img/zombies/z2_baisse.webp",
+   "size": 24618,
+   "sha": "e07f7d85fc691ee0afa0687d07a44496a4a493e4dbbb6de22ee1b70a1f0e37bb"
+  },
+  {
+   "p": "img/zombies/z2_choc.webp",
+   "size": 19126,
+   "sha": "7f278b2510b91c6cbe7be1d012a01786f78640f052cc8026f2c7a3ea77e65410"
+  },
+  {
+   "p": "img/zombies/z2_course1.webp",
+   "size": 29042,
+   "sha": "ee6240473bef3e4de3cea39e14de6e809ed0020d62ca6e3a72e692c5e1966328"
+  },
+  {
+   "p": "img/zombies/z2_course2.webp",
+   "size": 26912,
+   "sha": "6ef081fcc7bf0c55d1ddbadddbb4e0dbe97b13dbd03d335a340e275660a4d36f"
+  },
+  {
+   "p": "img/zombies/z2_course3.webp",
+   "size": 24036,
+   "sha": "d138c71370b0986c87ac4ca85dd1a6d4ae4fdd676fdcc55a14a1d7a24f39b4f7"
+  },
+  {
+   "p": "img/zombies/z2_course4.webp",
+   "size": 27864,
+   "sha": "d4959f2ba8acb19aec2b68524a361f66a212850720c4ba56e2ab83351f652e81"
+  },
+  {
+   "p": "img/zombies/z2_couvre.webp",
+   "size": 3220,
+   "sha": "76a3a7464bc7ee5c663e73ee529b86610d0dd5b128f82826c45ca714e1e0bd5d"
+  },
+  {
+   "p": "img/zombies/z2_debout.webp",
+   "size": 26056,
+   "sha": "de621318c4f399f2031150b74ca52a9a0c7fa5c5e06aa7814224386252f1ab3f"
+  },
+  {
+   "p": "img/zombies/z2_gros_saut.webp",
+   "size": 23328,
+   "sha": "48b9043233702c8acb55fa36133ea81e4a85536c92f4342c51ba7f4e33971802"
+  },
+  {
+   "p": "img/zombies/z2_revisse.webp",
+   "size": 24180,
+   "sha": "71f5f260649962892bec520b4a5d4e4533e8405c5ae14ec85b6666f7fd0d313d"
+  },
+  {
+   "p": "img/zombies/z2_sans_tete.webp",
+   "size": 19312,
+   "sha": "d296905a2c29ab9e9871d83983702ee35acfd3a91772779f0fcf3dcb5b26780b"
+  },
+  {
+   "p": "img/zombies/z2_saut.webp",
+   "size": 22234,
+   "sha": "6d86c91f6072ccf351810f651bb9a4130f9dbdb1c1f1626e580897c2dc9ba055"
+  },
+  {
+   "p": "img/zombies/z2_tete.webp",
+   "size": 14164,
+   "sha": "064fedb4249ab27bd94ec7685380faefb35a7f5187aa9978d0a1496f0d68f197"
+  },
+  {
+   "p": "img/zombies/z2_trebuche.webp",
+   "size": 26810,
+   "sha": "2bbc808f1bd3b200f3668defdfe07a509368e39f39a4e90b591825193086f812"
+  },
+  {
+   "p": "img/zombies/z2_victoire.webp",
+   "size": 27872,
+   "sha": "d2c3968f06882cd0b4e16cdff7766e2b8a10563d848f1bde49672060f2bb9ef3"
+  },
+  {
+   "p": "index.html",
+   "size": 1025,
+   "sha": "35587edde19e0a1b81de76a7fd759abbaacd580ba15cef1da667e2b5d4fe64fc"
+  },
+  {
+   "p": "invite.html",
+   "size": 564,
+   "sha": "6266e3754ddb854adb16227dc02a247fbe2577106409e215e85b198c108dcb9c"
+  },
+  {
+   "p": "js/app.js",
+   "size": 53786,
+   "sha": "beb6799b960b70521ce12538a3735fd7bb25decc3cac24d80492b4f081f45e0c"
+  },
+  {
+   "p": "js/core/art.js",
+   "size": 7657,
+   "sha": "67e991276f47f8d3ee8795790581f152b67637f6f5941467b9b11f41f2d07bc6"
+  },
+  {
+   "p": "js/core/art_rects.js",
+   "size": 4334,
+   "sha": "2a99cda0f4683002971feb8d4310322757cad7fc3af5e59e2af0bc5f2c2e9c42"
+  },
+  {
+   "p": "js/core/atlas.js",
+   "size": 1316,
+   "sha": "5deb015b3e05edf07b4c7f769565edacecc9f88dce43dac77ff18e9e00a54dff"
+  },
+  {
+   "p": "js/core/audio.js",
+   "size": 30267,
+   "sha": "eae747583d542d8773c4b907c4a091fa37ce71aa497b6156fb53b57d52392a9e"
+  },
+  {
+   "p": "js/core/avatars.js",
+   "size": 5266,
+   "sha": "e0e5f438ca2e57072ee5772b28297de7aa16f5840f305323389795fef22787a5"
+  },
+  {
+   "p": "js/core/boardkit.js",
+   "size": 35149,
+   "sha": "8f63c0d9ae7abcd902df9e6a041fab877ab31b49955bdfca5826ffff7e9b292b"
+  },
+  {
+   "p": "js/core/boom.js",
+   "size": 5772,
+   "sha": "663f19e6d70fb2f66874e0a424e32b68371988acd828b6b2b667776ee65c9bed"
+  },
+  {
+   "p": "js/core/calib.js",
+   "size": 10515,
+   "sha": "0d39069883dfa1ad728fe264c8c3a8f26380c19cb0f568f65862ddf005317a53"
+  },
+  {
+   "p": "js/core/chirurgien_art.js",
+   "size": 12237,
+   "sha": "a4a5710f78ced7cdcb5f46e0c236c9003fe8cee7a085b3ef63ed0a9b9e560ed9"
+  },
+  {
+   "p": "js/core/chirurgien_course.js",
+   "size": 7886,
+   "sha": "4706f082dc5d7043637ef5fabf13555a2cf3c62967b40f1dcc0a572b43e6885d"
+  },
+  {
+   "p": "js/core/code-grands.js",
+   "size": 5086,
+   "sha": "230f6cc5eb23673014f0359b5cbda6eed67a7b698214d6a31c0947119b1cb7cd"
+  },
+  {
+   "p": "js/core/dessus.js",
+   "size": 998,
+   "sha": "9f522a112c7b25e1ba7dc9aec301781d4cba1f17dd0fee0ff7fedcfa378ed05d"
+  },
+  {
+   "p": "js/core/duel_rects.js",
+   "size": 1047,
+   "sha": "3570f91340597564aafee4dbecdf6ee1ecb5611e3d40056b0f1041717653ac3f"
+  },
+  {
+   "p": "js/core/explain.js",
+   "size": 2375,
+   "sha": "89aa54169686d3fb95d977901408f7eff8be49270778822602e7a04ef80d02b7"
+  },
+  {
+   "p": "js/core/face.js",
+   "size": 684,
+   "sha": "bad68752e1231c02e724323df618e43f55c918fb19ee526160190895706b8bd7"
+  },
+  {
+   "p": "js/core/gems.js",
+   "size": 12045,
+   "sha": "37fd46275dc874b3bd257207feaeab943c13feb32b2d841cba3236e08f1306d0"
+  },
+  {
+   "p": "js/core/kit.js",
+   "size": 10112,
+   "sha": "9cab1861210c7dc1caae47e03de496da625f8d3ccbf6d07be49dd2e215a84742"
+  },
+  {
+   "p": "js/core/lanfiles.js",
+   "size": 5403,
+   "sha": "796616d1f0eae82686f085b84a27b904dcb25f04e865227e52245fbf381d542d"
+  },
+  {
+   "p": "js/core/level.js",
+   "size": 805,
+   "sha": "0a6e3ea2495c885cdf06ba1d4361bf8ba476e48dcc6b57d2b57fdd54c55c28e8"
+  },
+  {
+   "p": "js/core/logo.js",
+   "size": 3103,
+   "sha": "604d22eded43116a9b9816bbbe652399621fe87c00c27e85551e5b22fb83bf62"
+  },
+  {
+   "p": "js/core/manette.js",
+   "size": 20299,
+   "sha": "5dbcbabd8ac9fca198fc7f5470c15f6ae1988c9bdb8d70b38d45ee206d6814d1"
+  },
+  {
+   "p": "js/core/mecha_art.js",
+   "size": 48843,
+   "sha": "6c14b81d5b37ddcb02f8394d33a52f5c1a34a6867d49ce61912eba5e42c3d069"
+  },
+  {
+   "p": "js/core/mer_rects.js",
+   "size": 963,
+   "sha": "51cf37873e4f05a162f59df7453c5ec00040ed8e72307337a9b0580100493afa"
+  },
+  {
+   "p": "js/core/mer_world.js",
+   "size": 3289,
+   "sha": "6f965aa12340c766851f6678f1e6c96fb08dec4e192773372c3df6e411d9d472"
+  },
+  {
+   "p": "js/core/models.js",
+   "size": 25616,
+   "sha": "f3c8e50aaa4f4717e40d96fc8638bea8753fbe4d456ff551b523b2ab29e98678"
+  },
+  {
+   "p": "js/core/net.js",
+   "size": 18144,
+   "sha": "de5a6a3495366269bf43d7fc19888206a9c047d25dce2063ac73ca4d92c30a33"
+  },
+  {
+   "p": "js/core/profile.js",
+   "size": 3763,
+   "sha": "a9d76c4d0d247b173a29913a8fdfeaef8dce75765b732533ef6a65f56d3135ec"
+  },
+  {
+   "p": "js/core/remi.js",
+   "size": 28145,
+   "sha": "7a8f1a216ce372da5b1fd2197efd89292ef1574821b33d9f9aa3307e10793544"
+  },
+  {
+   "p": "js/core/saves.js",
+   "size": 11523,
+   "sha": "ac3708925ed4c0cbccd8f0ad6ae67f95e5d80997db200cdacac05f41c614fc2e"
+  },
+  {
+   "p": "js/core/sensors.js",
+   "size": 21770,
+   "sha": "f3ff0135f2daf344d87570f0cdfbb7c4f1070ff60f6035397641f897067e591f"
+  },
+  {
+   "p": "js/core/sensorui.js",
+   "size": 7875,
+   "sha": "8fda9d945eeba668c0f95a182e14068ea41e14ec8025db29f0b8d99ed1e3c2d6"
+  },
+  {
+   "p": "js/core/soundui.js",
+   "size": 4519,
+   "sha": "0dc94fc988581b16c3356e032e3ea2bad02c413a507aca0580194006761eee51"
+  },
+  {
+   "p": "js/core/sprites.js",
+   "size": 2154,
+   "sha": "e6e5090ecc9f8867be6b39f30176161a1f8b310dce542df44acae610726ba163"
+  },
+  {
+   "p": "js/core/strokes.js",
+   "size": 1484,
+   "sha": "b5b24fef3591f9a65da5914888aa6c7a699bef772e3bce0dde25670b0b2afe69"
+  },
+  {
+   "p": "js/core/tts.js",
+   "size": 1055,
+   "sha": "af9f2a90756d86887af606e833308371bff18d9a23a81247c907957dff3da2f1"
+  },
+  {
+   "p": "js/core/ui.js",
+   "size": 3180,
+   "sha": "a0daa443556d8e58ea800d928543592ba050fe9f7a19dd2cb517d0cec8271ea8"
+  },
+  {
+   "p": "js/core/ui_rects.js",
+   "size": 3509,
+   "sha": "01d585844fbef7811a23170a5b6018057ee36fe1812bd73ac7449284e5b48167"
+  },
+  {
+   "p": "js/core/uisprites.js",
+   "size": 563,
+   "sha": "c5ef1e7a664a2593eb57c7a10a316d2fedfc100550914d506275a89fbee859ec"
+  },
+  {
+   "p": "js/core/update.js",
+   "size": 3022,
+   "sha": "fa092114a5585f19f855285d268403175778c3f7716c90c601a7e4bdaf52dd4f"
+  },
+  {
+   "p": "js/core/util.js",
+   "size": 4844,
+   "sha": "513054937aec8501b94c5d4d2613e3fd1dd970bf8e01524eac9b6c9653c10192"
+  },
+  {
+   "p": "js/core/visee.js",
+   "size": 13613,
+   "sha": "851e2c2051ba110f504b89cefb64adb0b7a681fc159f66ee0b058828c1372441"
+  },
+  {
+   "p": "js/core/voixsons.js",
+   "size": 15853,
+   "sha": "e98acbb70dce32b77b86c900e832c5cd89a18f9db1e692cb0f01c7514ecad61c"
+  },
+  {
+   "p": "js/core/walk.js",
+   "size": 1680,
+   "sha": "1eea9c5878a749793a114837f74f6c37de61ed2adee46a993c40c2e2cd6112ba"
+  },
+  {
+   "p": "js/core/win.js",
+   "size": 4033,
+   "sha": "01564761f2bfa33dabec30cbf2f5d51358329ec0a7185525f0a42faa5f586b7d"
+  },
+  {
+   "p": "js/core/winfx.js",
+   "size": 1876,
+   "sha": "e2bcc75965419ea023b39037ed0fe28d7afd744cf32a2809534e67cf520d2835"
+  },
+  {
+   "p": "js/core/zone.js",
+   "size": 11313,
+   "sha": "35f66aff1182dca732362cca9d57a335871d7e2b43d35a7066656f418420041d"
+  },
+  {
+   "p": "js/games/base.js",
+   "size": 10253,
+   "sha": "b754a6a3acdef199842950068efad76fc9edbfb2e46b59a70e8fe218d19f040b"
+  },
+  {
+   "p": "js/games/bataille.js",
+   "size": 8975,
+   "sha": "32f723a022560890d5091af7a07de52347c62090366906e99b9bfad8f265cd08"
+  },
+  {
+   "p": "js/games/billard.js",
+   "size": 62136,
+   "sha": "af3cfc351798296c4f8fa67806523df110450dc7b81a1bbfb7bdfc78877bd269"
+  },
+  {
+   "p": "js/games/billes.js",
+   "size": 24606,
+   "sha": "31859574f87079c3f7e5139d8fc151c5b98731a3fd980f0c5da140c3cb70a4c3"
+  },
+  {
+   "p": "js/games/blackjack.js",
+   "size": 16419,
+   "sha": "b1906deea0be1064fa2a94fa1082e5c052e1e47fd6ced4cc6f8216f59075a49d"
+  },
+  {
+   "p": "js/games/brasdefer.js",
+   "size": 10533,
+   "sha": "dc51ef8dfd09b4647d3ca71a96595b49f0ed4d9cecb6ced68c58fbcdef27d7c0"
+  },
+  {
+   "p": "js/games/c_base.js",
+   "size": 10654,
+   "sha": "4d6c815bad0442dfc313764200455f5b9c16f3a8b71370724941321e7bf3edcc"
+  },
+  {
+   "p": "js/games/calcul.js",
+   "size": 10958,
+   "sha": "03387647906508753fee67dd6fcb2af1d8b208f6ea8b972949c9ff2925f95411"
+  },
+  {
+   "p": "js/games/canon_atlas.js",
+   "size": 1245,
+   "sha": "7a8a727a5bce47ae3fef042b54e264a54a76f37b5faf2b14b51b2f6775fa537e"
+  },
+  {
+   "p": "js/games/cards_icons.js",
+   "size": 9306,
+   "sha": "18a866d9012ccb4d35e10b14a24480bfdb9ab804a857db327869004d2676437d"
+  },
+  {
+   "p": "js/games/cards_kit.js",
+   "size": 30468,
+   "sha": "da2a160039ac6f5b0a2e6243dbdcd340e2e7e6b98db6ef1fc1b6c0b678e61d51"
+  },
+  {
+   "p": "js/games/chirurgien.js",
+   "size": 19302,
+   "sha": "a0e89b4c5f8fef8e10f40ceb5055aaffa904dba45fbd649ea39f390e32ab56b0"
+  },
+  {
+   "p": "js/games/couleurs.js",
+   "size": 11219,
+   "sha": "4e47a54a885ba50ddbf5fe9245a1ed93bac1de08e8b387d77608c1d2088161af"
+  },
+  {
+   "p": "js/games/cris.js",
+   "size": 12607,
+   "sha": "e009e64687a8c4adb5b812f9f74607af535b0095fdb9551fe04d0f802e70f2f3"
+  },
+  {
+   "p": "js/games/dames.js",
+   "size": 11565,
+   "sha": "c111578261cba00f20c6b88e4fe69d32a5ca4435407bd9395389ecbba1ea8e14"
+  },
+  {
+   "p": "js/games/dames_engine.js",
+   "size": 5072,
+   "sha": "a97497d2f1108b7d54538062a09506818810a55f77c3d916ae18fe316287dd4c"
+  },
+  {
+   "p": "js/games/dessin.js",
+   "size": 7491,
+   "sha": "65bdb9e4b86cf39868c8466230f145204fba1613cdcb233e6849711446097413"
+  },
+  {
+   "p": "js/games/echecs.js",
+   "size": 13789,
+   "sha": "8e2b3071cdeb6b91eb02f7c4cad330226c1cf8e474c6760876f98df985015a00"
+  },
+  {
+   "p": "js/games/echecs_engine.js",
+   "size": 11590,
+   "sha": "79af7ac520c2d0065a5ea13fe2461620080f21ecb0ef4a317d3f7f7babe08111"
+  },
+  {
+   "p": "js/games/epee.js",
+   "size": 20505,
+   "sha": "8178fd5e50b472544bd301f3a98d3662107a129bd78b9a401035dd5d052a2933"
+  },
+  {
+   "p": "js/games/familles.js",
+   "size": 11469,
+   "sha": "019f017dce14a570bcc788c7ca373121eaf37caf344b4437aa32f3549f8b0c87"
+  },
+  {
+   "p": "js/games/foret.js",
+   "size": 11445,
+   "sha": "5025adc3967bca275df8f5e5bd7cd9a352af7086370c38a5a6b73ed3e3d4a39e"
+  },
+  {
+   "p": "js/games/hache.js",
+   "size": 31541,
+   "sha": "ff044302507493d370f9c86f8496fba9fba946a21c10675c4bc2e7ce4d68135c"
+  },
+  {
+   "p": "js/games/index.js",
+   "size": 1699,
+   "sha": "2621a9f6a346bf1d2b67a32dc25f50a910c218f8b3265350352a229c0dc55c35"
+  },
+  {
+   "p": "js/games/kamikaze.js",
+   "size": 43684,
+   "sha": "d95906d3bdf6a052a38b4ee921b33d2385a570a6311c06029e596b93c04baf6f"
+  },
+  {
+   "p": "js/games/mastermind.js",
+   "size": 15039,
+   "sha": "6bb518d7a565564193f9442095e6ceada07c687d241425c5de5af0b4b767160d"
+  },
+  {
+   "p": "js/games/mecha.js",
+   "size": 77020,
+   "sha": "c5c723e9aa4406929918d6d9c264fdd98a2b80f93304a672cb5784dc9b9a0f76"
+  },
+  {
+   "p": "js/games/memory.js",
+   "size": 7522,
+   "sha": "ec1916a2afb019417c73968697026f26caec39fe66bfce60576a2d44c4de1419"
+  },
+  {
+   "p": "js/games/missiles.js",
+   "size": 27808,
+   "sha": "04ab37c51671795c647a046049a39633e802dd2326a9ac88a7013597760b9ca6"
+  },
+  {
+   "p": "js/games/morpion.js",
+   "size": 5893,
+   "sha": "8ffeced5e55b0c5ee6972c356ae58083b9a387b5572ca20b1c1190bd2a9c9afb"
+  },
+  {
+   "p": "js/games/morpion_engine.js",
+   "size": 3961,
+   "sha": "1da1626c8ef71a4f1b4670e19b57605a71d4e1b647afe52bff8e9cd29fabc9c0"
+  },
+  {
+   "p": "js/games/navale.js",
+   "size": 22887,
+   "sha": "7e07c456b426dcbc8cd31af0da0f1ad646f4e26e9ff6d18bbb9947b55df002b2"
+  },
+  {
+   "p": "js/games/navale_engine.js",
+   "size": 4606,
+   "sha": "e9fe0b94e72ba295d6dff533b3b84954df91a265393c5422b29316ff8faf4139"
+  },
+  {
+   "p": "js/games/othello.js",
+   "size": 6509,
+   "sha": "fe7fdd5124e51e2cf0c415ee82393a701f2ea4db86ea4a4cb33de395ecc99bc9"
+  },
+  {
+   "p": "js/games/othello_engine.js",
+   "size": 3535,
+   "sha": "71722ce8a5ce936f16d58fd2f77a6d07b429427d05d9b5b26b2aa639f2ffbb3a"
+  },
+  {
+   "p": "js/games/pack_a.js",
+   "size": 684,
+   "sha": "c52c9735b6e2aafa3504da96ff4fcf7fa810ded933d02bb9d30c8aca8f770c22"
+  },
+  {
+   "p": "js/games/pack_b.js",
+   "size": 2763,
+   "sha": "e3ab6774238b6a53758ea766f63eea2d155fb58e75fefc26fcb6720f5ea02376"
+  },
+  {
+   "p": "js/games/pack_c.js",
+   "size": 1051,
+   "sha": "25e248cde61d3d07804ab2847e7dbc7420a919f2741ef0dca83efa3bbedfb3b4"
+  },
+  {
+   "p": "js/games/pack_d.js",
+   "size": 254,
+   "sha": "6d6aa8436a52f0034ad1402bb20b1b19cf5e47ccdaa6bc355327e58b3a111fd9"
+  },
+  {
+   "p": "js/games/pack_d_kit.js",
+   "size": 11894,
+   "sha": "0a09b2506aa44d04fbca1fbeba6aaaa524ea918695ab5b8463119f6be5b21ee1"
+  },
+  {
+   "p": "js/games/pas.js",
+   "size": 7735,
+   "sha": "14bbd15afb2f063bd17e252054669c4aeecb91d6476c7db7bb707c44317b75e2"
+  },
+  {
+   "p": "js/games/patate.js",
+   "size": 16115,
+   "sha": "5b0f72d16a1211ed3ec36b9b38a46a55e4124943626017f8e4e300a7fc1ed917"
+  },
+  {
+   "p": "js/games/pfc.js",
+   "size": 10864,
+   "sha": "b40febb0b4cbeada185d164f49b6e7e8cd9590eff0b781a1911b7d89ecaa3609"
+  },
+  {
+   "p": "js/games/pointeurs.js",
+   "size": 13092,
+   "sha": "3022424f005bbc35a776f0cfd09453d0555c11dad9dcda09192771b8f3cee9e7"
+  },
+  {
+   "p": "js/games/puissance4.js",
+   "size": 5463,
+   "sha": "3f7c22297f521036afceb4ebf420ffbf6a8e8f4e75e89e136372712c156a0206"
+  },
+  {
+   "p": "js/games/puissance4_engine.js",
+   "size": 3591,
+   "sha": "fca3beed17552a40d557c79a93974a55c50293c34e62f167a1bfd60214c5bcbc"
+  },
+  {
+   "p": "js/games/radar.js",
+   "size": 20526,
+   "sha": "fe68922dc159de15a441cd1cb82cb29896339333330304acdc4ab1b08388ef81"
+  },
+  {
+   "p": "js/games/simon.js",
+   "size": 3950,
+   "sha": "58033dfc67a14ad6905945af0309ba16515fbe004bfc47f5b53a34e9fa545346"
+  },
+  {
+   "p": "js/games/soleil.js",
+   "size": 19433,
+   "sha": "4b345f0bf4c1059e3e4420371475356e5a0b6c7827d40e2ebd020bbfcd192421"
+  },
+  {
+   "p": "js/games/sortie.js",
+   "size": 17271,
+   "sha": "d263f797227b5fb95d3e601e46206e76adb00f35898fe308fbc3199b09241119"
+  },
+  {
+   "p": "js/games/sortie_bank.js",
+   "size": 8097,
+   "sha": "87b66a97cc078e740e9d39fb451e76df425edb3f66017c12b26558832d740919"
+  },
+  {
+   "p": "js/games/tour.js",
+   "size": 34965,
+   "sha": "f8d0797d66ae87ab60b28aee2160454270b7fa696e02bcbe644a8b9652cfaa37"
+  },
+  {
+   "p": "js/games/tour_engine.js",
+   "size": 24050,
+   "sha": "f2951793db91663edfbceb571c98ff5a65c18c321e9d9be96a01dd5c244b662c"
+  },
+  {
+   "p": "js/games/tresor.js",
+   "size": 24917,
+   "sha": "c1c8babadc4cf4e4660fba225d912f91542bbbe64c96d0c5e5d72e382ef56304"
+  },
+  {
+   "p": "js/games/vaisseau.js",
+   "size": 34075,
+   "sha": "5317c14009184b8eb83a5274d1436f10418e6464b59e367a5b600d07219aa29c"
+  },
+  {
+   "p": "js/games/zombies.js",
+   "size": 41682,
+   "sha": "70bc5e4863dfafc25c76210107c688bbff4103e8815fcb28071e3231d0da1b3c"
+  },
+  {
+   "p": "js/invite.js",
+   "size": 11674,
+   "sha": "32cccba0dcfb89e58383c727a22901f0477b34cacd47baa315b01187b2e53cb5"
+  },
+  {
+   "p": "js/selftest.js",
+   "size": 7890,
+   "sha": "d15c222900d13ff671c1f43e6885ee2a6d5bf215ce7145f5157aedd93f426a9c"
+  },
+  {
+   "p": "js/version.js",
+   "size": 154,
+   "sha": "a0256affdc0cdd085707ac7b9ffdae267ceada1517b653f7562412ea0d2a6136"
+  },
+  {
+   "p": "vendor/peerjs.min.js",
+   "size": 86948,
+   "sha": "7604d8c31bec4f134b0d15c2d80b1d095ea18af005354f439f14291fcd7b4168"
+  },
+  {
+   "p": "vendor/qrcode.mjs",
+   "size": 51907,
+   "sha": "ea91d7118a5395289170da848b7c6758b996163bfbccf312591ab65a4911b7c0"
+  }
+ ]
+}
